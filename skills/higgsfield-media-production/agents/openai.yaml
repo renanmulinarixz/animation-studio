@@ -1,4 +1,4 @@
 interface:
-  display_name: "Higgsfield Media Production"
-  short_description: "Choose Higgsfield models and manage generation costs"
-  default_prompt: "Use $higgsfield-media-production to plan or produce media with the models and spending limits appropriate to my project."
+  display_name: "Higgsfield Video Studio"
+  short_description: "Do briefing ao vídeo, com equipe e estilo sob medida"
+  default_prompt: "Use $higgsfield-media-production para entender meu pedido, perguntar o que falta, pesquisar o estilo, escolher os agentes e produzir o vídeo combinado."

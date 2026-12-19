@@ -1,71 +1,76 @@
-# Higgsfield Media Production
+![Higgsfield Video Studio](docs/estudio.svg)
 
-Skill reutilizável para planejar e produzir mídia com Higgsfield: escolher modelos pela tarefa, verificar benefícios gratuitos/Unlimited, respeitar o orçamento do projeto e preparar assets ou referências para outras ferramentas.
+# Higgsfield Video Studio
 
-O nome `higgsfield-media-production` identifica a plataforma e a função. A skill não depende de marca, setor, roteiro, duração, estética ou modelo de assistente específico.
+**Um estúdio de produção audiovisual que começa ouvindo o pedido.** A direção identifica o que já está decidido, pergunta o que falta e escolhe as pessoas, técnicas e ferramentas necessárias ao filme.
 
-## Uso
+[Skill principal](skills/higgsfield-media-production/SKILL.md) · [Abrir o diretório de agentes](.codex/agents) · [Catálogo de estilos](skills/higgsfield-media-production/assets/estilos.csv) · [Guia técnico](skills/higgsfield-media-production/references/ferramentas.md)
 
-Com a skill disponível no seu agente, invoque:
+## Comece com uma conversa
 
-```text
-Use $higgsfield-media-production para planejar imagens e vídeos para este projeto.
-Priorize os benefícios gratuitos e Unlimited realmente disponíveis.
-Créditos podem ser usados somente para imagens, até o limite que informei neste projeto.
-Não inicie gerações enquanto estivermos apenas planejando.
+> Use $higgsfield-media-production. Quero lançar um produto com um vídeo. Tenho a embalagem e uma ideia para o som. Antes de produzir, descubra comigo o que falta e sugira duas direções.
+
+O produtor pergunta pelo produto, pelo público, pelo destino e pelo efeito desejado. Se o usuário já respondeu a essas perguntas, o estúdio aproveita o contexto. Se ele pedir só uma proposta, a equipe entrega a proposta. Se pedir o filme, a equipe segue até a exportação, dentro dos recursos autorizados.
+
+**Prefere uma ficha visual?** Baixe o [painel offline](https://raw.githubusercontent.com/renanmulinarixz/higgsfield-media-production/main/Estudio.html) ou abra [Estudio.html](Estudio.html) na cópia local do repositório. O GitHub exibe o código do arquivo. Salve o HTML no computador para usar os controles. Nele você pesquisa estilos, combina referências, experimenta uma composição de equipe e exporta o briefing em JSON para o assistente.
+
+## Quem faz o quê
+
+| Etapa | Responsáveis | Saída |
+| --- | --- | --- |
+| 01 · Entrevista | [Direção](.codex/agents/dot_direcao.toml) | Intenção, materiais, decisões e perguntas em aberto |
+| 02 · Descoberta | [Recursos](.codex/agents/dot_recursos.toml) e [pesquisa](.codex/agents/dot_pesquisa.toml) | Agentes disponíveis, modelos, referências e limites |
+| 03 · Concepção | [Roteiro](.codex/agents/dot_roteiro.toml) e [arte](.codex/agents/dot_arte.toml) | Decupagem, linguagem visual e prova do trecho crítico |
+| 04 · Produção | [Geração](.codex/agents/dot_geracao.toml), [animação](.codex/agents/dot_animacao.toml) e [som](.codex/agents/dot_som.toml) | Tomadas, cenas editáveis, voz ou trilha conforme o pedido |
+| 05 · Finalização | [Montagem](.codex/agents/dot_montagem.toml) e [qualidade](.codex/agents/dot_qualidade.toml) | Versões finais e revisão com evidências |
+
+Use apenas as funções que fizerem sentido. Cada dot é um perfil de agente. Em um ambiente sem delegação, o mesmo assistente pode seguir o [guia de responsabilidades](skills/higgsfield-media-production/references/equipe.md) em sequência.
+
+## Uma equipe diferente para cada filme
+
+| Pedido | Primeira decisão | Prova |
+| --- | --- | --- |
+| Documentário de 12 minutos | Quais depoimentos e autorizações já existem? | Um trecho com som direto e planos de apoio |
+| Anúncio vertical de 15 segundos | Qual produto, promessa e texto de marca devem ser fiéis? | Um plano de uso com embalagem legível |
+| Clipe de recortes em papel | Que música está autorizada e quais viradas guiam a montagem? | Uma frase musical com movimento e luz coerentes |
+| Tutorial de software | Qual é o estado inicial e a tarefa que o público vai repetir? | Uma reprodução do fluxo com dados de teste |
+| Explicação em maquete 3D | Qual é a pergunta e onde está a evidência? | A câmera revela a causa em um ângulo legível |
+
+## 28 linguagens para começar
+
+**Desenho e animação** · Toon Puppets, Stick Figures, Flat Glow, Sketchbook, aquarela, tipografia cinética e infografia.
+
+**Espaço e volume** · 3D Low-Poly, Battle 3D, 3D Map, Glossy Space, voxel, cel shading e maquete.
+
+**Técnicas híbridas e quadro a quadro** · HD-2D Pixel, personagens 2D em mundo 3D, recorte, argila, objetos, rotoscopia, colagem e arquivo narrado.
+
+**Filmagem, captura e edição** · produto, documentário, ficção, relato em primeira pessoa, captura de tela e clipe ritmado.
+
+Para cada opção, o [catálogo](skills/higgsfield-media-production/assets/estilos.csv) descreve aplicação, aparência, movimento e um teste visual. Quando a referência estiver fora da lista, siga o [método de pesquisa de estilos](skills/higgsfield-media-production/references/estilos.md) e construa uma ficha própria.
+
+## Instalação
+
+1. Copie a pasta [higgsfield-media-production](skills/higgsfield-media-production) inteira para o diretório de skills do assistente. No Codex, uma opção por projeto é `.agents/skills/`.
+2. Para perfis de agentes no Codex, copie os TOML de [`.codex/agents/`](.codex/agents) para a pasta equivalente do projeto. Preserve configurações locais que já existirem. O assistente também pode assumir os papéis diretamente.
+3. Chame `$higgsfield-media-production` em uma conversa. Use o painel se preferir entregar suas respostas em arquivo.
+
+O nome de instalação foi preservado para facilitar a atualização. O painel roda offline. O uso de Higgsfield depende de ferramentas, conta e autorização do projeto. O dot de recursos confere condições e custos antes de solicitar gerações. Nenhuma chave ou mídia privada acompanha a distribuição.
+
+## Teste o estúdio
+
+O [exemplo UMBRA](skills/higgsfield-media-production/assets/exemplo) inclui uma ficha, uma cena original e uma montagem. Para experimentar a parte de planejamento, use Python 3.11 ou superior.
+
+```sh
+python skills/higgsfield-media-production/scripts/estudio.py --buscar papel
+python skills/higgsfield-media-production/scripts/estudio.py --ficha skills/higgsfield-media-production/assets/exemplo/briefing.json
 ```
 
-Outros exemplos:
+O [guia técnico](skills/higgsfield-media-production/references/ferramentas.md) explica como renderizar com Node.js e Playwright e montar vídeos com FFmpeg. Uma cena gerada por código, uma tomada de câmera ou um clipe vindo de um serviço conectado podem alimentar a mesma montagem. Para gerar material novo por IA, o assistente deve executar o fluxo de [descoberta e geração](skills/higgsfield-media-production/references/recursos.md).
 
-```text
-Use $higgsfield-media-production para criar uma imagem de produto conforme estas referências.
-Use apenas uma rota gratuita ou Unlimited que cubra a configuração escolhida.
+Com Python e FFmpeg instalados, rode a suíte de testes local.
+
+```sh
+python tests/test_studio.py -v
 ```
 
-```text
-Use $higgsfield-media-production para preparar um estudo de transição para meu editor.
-Preserve o objeto entre os dois quadros e entregue uma descrição do movimento para implementação.
-```
-
-Também atende a imagens finais, cenas cinematográficas, edição, vetores e áudio, desde que o pedido e a autorização daquele projeto incluam esses resultados. Não impõe que toda animação seja feita em código.
-
-## Estrutura e instalação
-
-```text
-plugin.json
-skills/
-  higgsfield-media-production/
-    SKILL.md
-    agents/openai.yaml
-    references/
-      model-selection.md
-      spending-and-recovery.md
-      motion-handoff.md
-```
-
-O pacote contém uma skill no formato [Agent Skills](https://agentskills.io/specification) e um `plugin.json` portátil para hosts compatíveis com [Agent Plugins](https://developers.openai.com/plugins/build/plugins). A distribuição pelo GitHub não equivale à aprovação ou publicação no diretório oficial de plugins.
-
-Para instalar somente a skill no Codex, peça ao `$skill-installer` para instalar a pasta `skills/higgsfield-media-production` deste repositório, usando a URL correspondente após a publicação:
-
-```text
-Instale com $skill-installer:
-https://github.com/renanmulinarixz/higgsfield-media-production/tree/main/skills/higgsfield-media-production
-```
-
-A pasta inteira também pode ser copiada para o diretório de skills reconhecido pelo agente. No Codex, o guia atual descreve `.agents/skills/` para escopo de projeto e `~/.agents/skills/` para o usuário; siga a [documentação da sua versão](https://learn.chatgpt.com/docs/build-skills) se o caminho for diferente. Publicar este pacote não instala a skill automaticamente na máquina.
-
-A skill usa o conector Higgsfield disponível no ambiente ou um caminho de navegador suportado quando necessário. Ela não inclui credenciais, não configura uma conexão MCP e não garante acesso a modelos ou benefícios. A autenticação com Higgsfield é feita pela integração apropriada do seu agente.
-
-## O que permanece atualizado
-
-Modelos, preços, formatos, resolução e benefícios são descobertos no momento da tarefa. Este pacote não incorpora um catálogo congelado nem os dados de uma conta. Permissão de gasto e restrições são extraídas do pedido atual; não são concedidas pela instalação da skill.
-
-Os detalhes são carregados conforme a necessidade: seleção de modelos, gastos/recuperação e handoff de motion ficam em referências separadas.
-
-## Licença e relação com a plataforma
-
-MIT. Projeto independente, sem vínculo oficial com Higgsfield ou OpenAI. O uso dos serviços continua sujeito às condições dos respectivos provedores.
-
-## Skill de motion em repositório próprio
-
-O processo geral de criação de motion, adaptável a diferentes temas, marcas e ferramentas, está em [Motion Production](https://github.com/renanmulinarixz/motion-production). Este repositório mantém a skill de uso do Higgsfield: modelos, benefícios, custos, gerações e handoff de mídia.
+[Entrevista](skills/higgsfield-media-production/references/briefing.md) · [Casos de atendimento](skills/higgsfield-media-production/references/casos.md) · [Produção e aceite](skills/higgsfield-media-production/references/producao.md) · [Fontes](skills/higgsfield-media-production/references/fontes.md) · [Licença MIT](LICENSE)

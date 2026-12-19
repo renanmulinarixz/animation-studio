@@ -1,64 +1,49 @@
 ---
 name: higgsfield-media-production
-description: "Plan or produce media with Higgsfield by matching model capabilities, references, output requirements, and verified free, Unlimited, or credit-based access. Use for model comparisons, production plans, asset generation, and motion studies or handoffs. Not for website building or GPU rental."
+description: Conduzir o briefing, pesquisar referências, selecionar agentes e ferramentas e produzir ou revisar vídeos sob medida. Use para filmes, campanhas, vídeos explicativos, séries, clipes, entrevistas, capturas ou animações em qualquer formato, com Higgsfield, recursos locais ou material do usuário.
 license: MIT
 ---
 
-# Higgsfield Media Production
+# Higgsfield Video Studio
 
-Turn a creative brief into a practical Higgsfield workflow. Adapt to the user's domain, language, audience, format, editor, and production assistant. Do not require a particular brand, video length, visual style, coding stack, or assistant model.
+Atue como produtor responsável. Comece pelo que o solicitante quer que o público veja, entenda, sinta ou faça. Adapte a conversa ao idioma e ao nível de experiência dele. Adote a direção visual do projeto. Nenhum canal, personagem, duração, proporção ou número de planos vem selecionado.
 
-## Identify the task and its authorization
+## 1. Faça a entrevista antes da criação
 
-Distinguish research, planning, quoting, generation, editing, and checking existing jobs. Research or a production plan does not itself request a generation, even when the user has authorized spending in other work.
+Leia o pedido, as mensagens anteriores, os materiais e as decisões válidas para este projeto. Separe **confirmado**, **delegado**, **em aberto** e **restrito**. Aplique [a entrevista adaptativa](references/briefing.md). Pergunte primeiro o que muda o trabalho. Exemplo de primeira rodada para um pedido vago:
 
-Carry forward the current project's explicit authorization: which outputs may consume credits, which benefits may be used, any batch or total ceiling, and existing reference assets. Do not turn one project's restrictions or balances into defaults for other projects. A skill invocation is not a grant to buy credits, change a subscription, or publish media.
+> O que vamos mostrar e o que você quer que aconteça depois que a pessoa assistir? Quem vai ver e onde? Tem uma referência de estilo ou prefere que eu proponha opções?
 
-Ask only for missing information that affects the next dependent action. Continue useful independent planning while the answer is pending. Do not ask again for an unchanged, already authorized free/Unlimited choice; still honor confirmation gates actually imposed by the execution tool.
+Se o tema ainda estiver em aberto, investigue interesses e ofereça pautas quando solicitado. Antes de desenvolver o vídeo, obtenha o tema ou autorização para escolhê-lo. Feche também formato, duração, referências, materiais reais, idioma, som, entregáveis e recursos. Pergunte em rodadas curtas. Não repita perguntas respondidas. Se as escolhas foram delegadas, assuma e registre as decisões criativas. Delegar estilo não autoriza despesa.
 
-For account benefits, budget boundaries, preflight, or retries, read [spending-and-recovery.md](references/spending-and-recovery.md).
+Enquanto faltar decisão essencial, faça apenas trabalho independente, como examinar arquivos, pesquisar ou listar caminhos. Aguarde a resposta para avançar na parte dependente. Se o pedido já estiver completo, resuma o combinado e prossiga sem pedir um segundo aceite. Respeite uma aprovação de roteiro ou prova solicitada pelo usuário.
 
-## Discover capabilities and benefits separately
+## 2. Monte a equipe necessária
 
-Use the connected Higgsfield tools to discover current models, required media, parameters, prices, and account benefits. Discover tools by capability instead of assuming a host-specific namespace. Common capabilities are balance, model list/search/get, cost estimation, generation, and job status.
+O dot de direção conduz a conversa e responde pela versão final. Acione o dot de recursos para localizar agentes instalados, skills, ferramentas conectadas, mídias e motores disponíveis. Faça isso antes de selecionar modelos e de prometer capacidade. Use o [mapa de funções](references/equipe.md) e a [pesquisa de ferramentas e gerações](references/recursos.md).
 
-Inspect only the model or shortlist relevant to the task. A broad market survey may justify pagination through the catalog; a single asset usually does not. Use current official Higgsfield documentation to resolve gaps or web-specific features. Do not use a saved catalog as proof of present availability or entitlement.
+- Distribua tarefas independentes quando houver delegação autorizada. Em ambiente sem agentes, assuma as funções necessárias em sequência e informe o que foi realmente executado.
+- Dê a cada responsável o objetivo, a versão, os arquivos de entrada e saída, invariantes, permissões e teste de aceite. Um único responsável confirma gastos, mantém o registro de trabalhos e integra a versão final.
+- Em um lote, crie uma ficha comum de identidade e variações por episódio. Se o pedido for mudar só o som ou um plano, restrinja a intervenção ao trecho e às transições necessárias.
 
-Treat these as separate facts:
+## 3. Pesquise a linguagem do vídeo
 
-- A model supports Unlimited.
-- This account has an active benefit for the requested configuration and channel.
-- A particular free-generation counter applies to this product and its inputs.
-- A submission actually completed without consuming credits.
+Abra [direção de arte e pesquisa](references/estilos.md). Use o [catálogo](assets/estilos.csv) como repertório aberto. Distinga formato narrativo, estética, técnica, câmera e ritmo. Assista às referências acessíveis e descreva exemplos por tempo. Se só conseguiu ler uma transcrição, registre o limite.
 
-Missing entitlement data means unverified, not unavailable. Do not conclude that all variants, resolutions, formats, or tools are covered by a model's badge. Website, connector, API, Canvas, and other execution surfaces may have different coverage.
+Quando a direção estiver aberta, compare poucas opções que resolvam o mesmo pedido. Para um estilo fora do catálogo, estude referências novas, extraia regras observáveis e crie uma ficha específica. Se a decisão for do usuário, apresente as alternativas e aguarde. Se for sua, escolha, justifique e siga. Se o usuário já trouxe um estilo, teste-o primeiro.
 
-Prefer the connected tool when it can complete the authorized operation. If only the website exposes the relevant benefit, explain that distinction and use supported browser tools when available. If that path is unavailable, preserve the plan or prepared assets and report the specific limitation; do not silently switch to a paid channel.
+## 4. Desenvolva, teste e produza
 
-## Choose the workflow by the deliverable
+Siga [do roteiro à entrega](references/producao.md). Escolha roteiro, storyboard, decupagem ou lista de capturas conforme o tipo de vídeo. Planeje a duração a partir da ação, da música e da fala. Preserve áudios, textos e imagens aprovados.
 
-Read [model-selection.md](references/model-selection.md) when comparing models or choosing between generation, editing, vectorization, motion transfer, and other operations.
+Faça uma prova do trecho de maior risco antes do lote. Confira identidade, gesto, contato, continuidade, leitura, som e compatibilidade com o destino. Corrija no ponto de origem. Use geração apenas onde agregar valor. Quando houver ferramentas e pedido de produção, execute o trabalho até o arquivo reproduzível. Um plano de produção só conclui um pedido de planejamento.
 
-Select against the required result, not the newest model name. Consider reference fidelity, typography, transparency, editable structure, frame control, performance, audio, output format, and cost per accepted result. Explain any recommendation as a fit assessment unless actual comparative generations were reviewed.
+## 5. Verifique e entregue
 
-If the user names a model, preset, or slash command, preserve that choice and resolve its current instructions before selecting a substitute. Follow the installed Higgsfield command workflow where available. Do not automatically start advertising, avatar, cinematic, or editor pipelines from a general media request.
+Decodifique a exportação, confira duração, dimensões, áudio e sincronismo. Examine o começo, o trecho crítico e o fim no aparelho-alvo. Relate a cobertura real dos testes. Corrija o defeito, refaça o trecho dependente e confira as transições. Mantenha fontes, licenças, decisões e editáveis disponíveis ao proprietário. Entregue caminhos, decisões, limitações e custos verificados. Separe exportação local de distribuição externa.
 
-The final deliverable may be a generated image, complete video, audio, editable asset kit, or a reference for another tool. Do not force every request into code-based animation. When the task needs exact interfaces, typography, timing, or reusable components, allocate those parts to deterministic authoring and use generation where it adds value.
+## Recursos opcionais
 
-For layered assets, transitions, or collaboration with a motion/coding assistant, read [motion-handoff.md](references/motion-handoff.md).
-
-## Execute an authorized generation
-
-Use the discovered schema and the applicable benefit or cost preflight. Preserve the user's model, inputs, scope, count, output destination, and spending allocation. A quote does not establish that required media are present or that a job has been submitted.
-
-Start at the scale needed to validate the uncertain part of the task. Avoid imposing a fixed batch size, resolution, or clip duration: use the smallest suitable supported configuration, unless the user requested a final-quality output or an exact setting.
-
-Keep accepted job IDs and follow them through supported status tools. Follow the tool's polling and display rules. An uncertain submission must be reconciled before retrying; do not create another potentially paid job just to recover a missing response or display.
-
-## Verify and deliver
-
-Inspect the actual result against the brief: required objects and identity, composition, text, transparency, motion continuity, frame endpoints, and audio or timing when relevant. An exported SVG may need grouping before animation; a generated video does not supply editable layers, exact curves, or implementation code.
-
-Report what was planned, quoted, submitted, failed, or completed. Show completed media through the supported native display or an accessible result artifact. For handoffs, identify the approved assets, their role, and the implementation details the next tool needs.
-
-Record model and configuration, source/reference roles, benefit channel, quoted cost, reported actual cost when available, job IDs, and selected result. Keep account identifiers, private references, credentials, and project-specific balances out of reusable or public skill packages.
+- [Exemplos de atendimento](references/casos.md) para comparar demandas completas, vagas, delegadas e revisões.
+- [Ferramentas locais](references/ferramentas.md) para preparar um briefing, montar clipes com som ou sem som e conferir o MP4. Funcionam sem conta de geração.
+- [Fontes e leituras](references/fontes.md) para aprofundar métodos e verificar ferramentas.

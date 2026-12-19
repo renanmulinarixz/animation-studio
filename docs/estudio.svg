@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 408" width="1280" height="408" role="img" aria-labelledby="title">
+<title id="title">Higgsfield Video Studio — estúdio de produção audiovisual</title>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2=".35"><stop stop-color="#081f22"/><stop offset="1" stop-color="#16413e"/></linearGradient>
+ <linearGradient id="ring"><stop stop-color="#efffc8"/><stop offset="1" stop-color="#adfa87"/></linearGradient>
+ <g id="ticks" stroke="#8fc5a5" stroke-width="2"><path d="M0 -214v16 M18 -213v8 M36 -211v8 M54 -207v8 M72 -202v8 M90 -194v8"/></g>
+</defs>
+<rect width="1280" height="408" fill="url(#bg)" rx="26"/>
+<g transform="translate(1024 204)">
+<use href="#ticks" transform="rotate(0)"/>
+<use href="#ticks" transform="rotate(30)"/>
+<use href="#ticks" transform="rotate(60)"/>
+<use href="#ticks" transform="rotate(90)"/>
+<use href="#ticks" transform="rotate(120)"/>
+<use href="#ticks" transform="rotate(150)"/>
+<use href="#ticks" transform="rotate(180)"/>
+<use href="#ticks" transform="rotate(210)"/>
+<use href="#ticks" transform="rotate(240)"/>
+<use href="#ticks" transform="rotate(270)"/>
+<use href="#ticks" transform="rotate(300)"/>
+<use href="#ticks" transform="rotate(330)"/>
+<ellipse fill="none" stroke="url(#ring)" stroke-width="1.8" rx="180" ry="63" transform="rotate(0)" opacity="0.45"/>
+<ellipse fill="none" stroke="url(#ring)" stroke-width="1.8" rx="180" ry="69" transform="rotate(14)" opacity="0.485"/>
+<ellipse fill="none" stroke="url(#ring)" stroke-width="1.8" rx="180" ry="75" transform="rotate(28)" opacity="0.52"/>
+<ellipse fill="none" stroke="url(#ring)" stroke-width="1.8" rx="180" ry="81" transform="rotate(42)" opacity="0.555"/>
+<ellipse fill="none" stroke="url(#ring)" stroke-width="1.8" rx="180" ry="87" transform="rotate(56)" opacity="0.5900000000000001"/>
+<ellipse fill="none" stroke="url(#ring)" stroke-width="1.8" rx="180" ry="93" transform="rotate(70)" opacity="0.625"/>
+<ellipse fill="none" stroke="url(#ring)" stroke-width="1.8" rx="180" ry="99" transform="rotate(84)" opacity="0.66"/>
+<ellipse fill="none" stroke="url(#ring)" stroke-width="1.8" rx="180" ry="105" transform="rotate(98)" opacity="0.6950000000000001"/>
+<ellipse fill="none" stroke="url(#ring)" stroke-width="1.8" rx="180" ry="111" transform="rotate(112)" opacity="0.73"/>
+<ellipse fill="none" stroke="url(#ring)" stroke-width="1.8" rx="180" ry="117" transform="rotate(126)" opacity="0.7650000000000001"/>
+<ellipse fill="none" stroke="url(#ring)" stroke-width="1.8" rx="180" ry="123" transform="rotate(140)" opacity="0.8"/>
+<ellipse fill="none" stroke="url(#ring)" stroke-width="1.8" rx="180" ry="129" transform="rotate(154)" opacity="0.835"/>
+<ellipse fill="none" stroke="url(#ring)" stroke-width="1.8" rx="180" ry="135" transform="rotate(168)" opacity="0.8700000000000001"/>
+<ellipse fill="none" stroke="url(#ring)" stroke-width="1.8" rx="180" ry="141" transform="rotate(182)" opacity="0.905"/>
+<circle r="69" fill="#d7ff8a"/><path d="M-15 -27L30 0 -15 27Z" fill="#0b3532"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif" fill="#f5faef">
+ <text x="64" y="72" fill="#dcff91" font-family="monospace" font-size="19" letter-spacing="4">PRODUÇÃO AUDIOVISUAL   /   V.2</text>
+ <text x="59" y="177" font-weight="800" font-size="101" letter-spacing="-5">Higgsfield</text>
+ <text x="59" y="275" font-weight="800" font-size="101" letter-spacing="-5">Video Studio</text>
+ <text x="65" y="350" font-size="24">Briefing   /   Direção   /   Produção   /   Montagem</text>
+</g></svg>

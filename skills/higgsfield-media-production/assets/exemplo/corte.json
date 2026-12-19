@@ -1,0 +1,13 @@
+{
+  "largura": 1280,
+  "altura": 720,
+  "fps": 25,
+  "som": "silencio",
+  "planos": [
+    {
+      "arquivo": "cena.mp4",
+      "inicio": 0,
+      "quadros": 150
+    }
+  ]
+}

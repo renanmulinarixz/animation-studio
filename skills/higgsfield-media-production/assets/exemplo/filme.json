@@ -1,0 +1,14 @@
+{
+  "largura": 1280,
+  "altura": 720,
+  "fps": 25,
+  "quadros": 150,
+  "cena": "eclipse.js",
+  "provas": [
+    0,
+    52,
+    75,
+    107,
+    149
+  ]
+}
