@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 408" width="1280" height="408" role="img" aria-labelledby="title">
-<title id="title">Higgsfield Video Studio — estúdio de produção audiovisual</title>
+<title id="title">Animation Studio — estúdio de produção audiovisual</title>
 <defs>
  <linearGradient id="bg" x1="0" y1="0" x2="1" y2=".35"><stop stop-color="#081f22"/><stop offset="1" stop-color="#16413e"/></linearGradient>
  <linearGradient id="ring"><stop stop-color="#efffc8"/><stop offset="1" stop-color="#adfa87"/></linearGradient>
@@ -36,8 +36,8 @@
 <circle r="69" fill="#d7ff8a"/><path d="M-15 -27L30 0 -15 27Z" fill="#0b3532"/>
 </g>
 <g font-family="Arial, Helvetica, sans-serif" fill="#f5faef">
- <text x="64" y="72" fill="#dcff91" font-family="monospace" font-size="19" letter-spacing="4">PRODUÇÃO AUDIOVISUAL   /   V.2</text>
- <text x="59" y="177" font-weight="800" font-size="101" letter-spacing="-5">Higgsfield</text>
- <text x="59" y="275" font-weight="800" font-size="101" letter-spacing="-5">Video Studio</text>
- <text x="65" y="350" font-size="24">Briefing   /   Direção   /   Produção   /   Montagem</text>
+ <text x="64" y="72" fill="#dcff91" font-family="monospace" font-size="19" letter-spacing="4">ANIMAÇÃO E VÍDEO   /   V.2</text>
+ <text x="59" y="177" font-weight="800" font-size="101" letter-spacing="-5">Animation</text>
+ <text x="59" y="275" font-weight="800" font-size="101" letter-spacing="-5">Studio</text>
+ <text x="65" y="350" font-size="24">Roteiro   /   Arte   /   Animação   /   Montagem</text>
 </g></svg>

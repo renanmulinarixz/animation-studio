@@ -1,0 +1,4 @@
+interface:
+  display_name: "Animation Studio"
+  short_description: "Animação e vídeo, do briefing à montagem"
+  default_prompt: "Use $animation-studio para entender meu pedido, perguntar o que falta, pesquisar o estilo, escolher os agentes e produzir o vídeo combinado."

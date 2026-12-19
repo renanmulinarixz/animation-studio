@@ -18,10 +18,10 @@ Procure por capacidade e leia o esquema efetivo de entrada e saída. Se faltar u
 
 ## Escolha do meio
 
-- **Higgsfield.** Procure modelos por tipo de entrada e resultado. Confira se há referência visual, quadro inicial e final, duração, proporção, áudio, consistência entre planos, edição localizada ou controle de câmera. Reavalie no momento da execução. Consulte [controles de câmera](https://higgsfield.ai/camera-controls) e [imagem para vídeo](https://higgsfield.ai/image-to-video-ai) quando forem pertinentes.
 - **Captação ou arquivos reais.** Preserve a realidade de depoimentos, interfaces, produtos, documentos e eventos. Proponha lista de captação quando as imagens necessárias não existirem. Diferencie reconstituição de registro real.
 - **Código ou ferramenta de animação.** Use para dados, mapas, mecanismos precisos, tipografia, diagramas e continuidade de personagens controláveis. Verifique suporte a fontes, aceleração gráfica, decodificadores e codecs de entrega.
 - **Híbrido.** Teste um personagem 2D sobre cenário tridimensional, um fundo gerado com produto real em primeiro plano ou composição de tomadas em uma montagem local. Alinhe perspectiva, ruído, sombra e cor.
+- **Geração externa opcional.** Procure modelos por tipo de entrada e resultado. Confira se há referência visual, quadro inicial e final, duração, proporção, áudio, consistência entre planos, edição localizada ou controle de câmera. Reavalie no momento da execução. Se a produção usar Higgsfield, consulte [controles de câmera](https://higgsfield.ai/camera-controls) e [imagem para vídeo](https://higgsfield.ai/image-to-video-ai) quando forem pertinentes.
 
 ## Custo e recuperação
 

@@ -1,10 +1,10 @@
 ---
-name: higgsfield-media-production
-description: Conduzir o briefing, pesquisar referências, selecionar agentes e ferramentas e produzir ou revisar vídeos sob medida. Use para filmes, campanhas, vídeos explicativos, séries, clipes, entrevistas, capturas ou animações em qualquer formato, com Higgsfield, recursos locais ou material do usuário.
+name: animation-studio
+description: Criar e revisar animações e vídeos sob medida, do briefing à montagem. Use para animação 2D, 3D, stop motion, técnicas híbridas, filmes, campanhas, clipes, entrevistas ou tutoriais. Pesquise referências e selecione agentes, ferramentas locais e serviços opcionais conforme o projeto.
 license: MIT
 ---
 
-# Higgsfield Video Studio
+# Animation Studio
 
 Atue como produtor responsável. Comece pelo que o solicitante quer que o público veja, entenda, sinta ou faça. Adapte a conversa ao idioma e ao nível de experiência dele. Adote a direção visual do projeto. Nenhum canal, personagem, duração, proporção ou número de planos vem selecionado.
 

@@ -8,7 +8,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SKILL = ROOT / "skills/higgsfield-media-production"
+SKILL = ROOT / "skills/animation-studio"
 sys.path.insert(0, str(SKILL / "scripts"))
 import estudio
 import montar

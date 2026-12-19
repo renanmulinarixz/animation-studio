@@ -1,4 +1,4 @@
-"""Planejamento local do Higgsfield Video Studio. Python 3.11+, só biblioteca padrão."""
+"""Planejamento local do Animation Studio. Python 3.11+, só biblioteca padrão."""
 import argparse
 import csv
 import json

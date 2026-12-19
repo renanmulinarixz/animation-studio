@@ -1,12 +1,12 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "higgsfield-media-production",
+  "name": "animation-studio",
   "version": "2.0.0",
-  "description": "Higgsfield Video Studio. Produção audiovisual sob medida com briefing adaptativo, descoberta de agentes e modelos, direção de arte, geração, edição e revisão.",
+  "description": "Animation Studio. Animação e produção de vídeo sob medida com briefing adaptativo, descoberta de agentes e modelos, direção de arte, geração, edição e revisão.",
   "author": {
     "name": "renanmulinarixz",
     "url": "https://github.com/renanmulinarixz"
   },
-  "repository": "https://github.com/renanmulinarixz/higgsfield-video-studio",
+  "repository": "https://github.com/renanmulinarixz/animation-studio",
   "license": "MIT"
 }

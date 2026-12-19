@@ -7,13 +7,13 @@ Execute os exemplos a partir da raiz do clone. Defina `S` como o caminho da past
 Abra `Estudio.html` na raiz do repositório. A pasta da skill contém o [modelo do painel](../assets/painel.in) e o catálogo para reproduzir a página em qualquer projeto. Python 3.11 ou superior é suficiente para o planejamento.
 
 ```sh
-S=skills/higgsfield-media-production
+S=skills/animation-studio
 python "$S/scripts/estudio.py" --buscar papel
 python "$S/scripts/estudio.py" --painel --saida meu-estudio.html
 python "$S/scripts/estudio.py" --ficha "$S/assets/exemplo/briefing.json" --saida planejamento.md
 ```
 
-No PowerShell a primeira linha é `$S='skills/higgsfield-media-production'`. No restante, `$S` funciona dentro das aspas duplas nos dois ambientes. Os arquivos de saída devem ser novos.
+No PowerShell a primeira linha é `$S='skills/animation-studio'`. No restante, `$S` funciona dentro das aspas duplas nos dois ambientes. Os arquivos de saída devem ser novos.
 
 Preencha a ficha na aba Pedido ou use o JSON do exemplo. No catálogo, uma escolha é acrescentada ao campo de estilo. É possível descrever uma referência nova. Na aba de equipe, escolha a rota, revise as próximas perguntas e baixe o JSON. O navegador mantém os campos só durante a sessão. Se quiser retomar, reabra o arquivo exportado. Nenhuma entrada é enviada a um servidor pelo painel.
 
@@ -39,7 +39,7 @@ O motor chama `window.desenhar(ctx, segundos, estado)`. O estado inclui a ficha,
 O montador recebe um JSON e vídeos locais. Requer Python 3.11+ e FFmpeg com libx264 e AAC. Copie a ficha [corte.json](../assets/exemplo/corte.json) para a pasta do MP4, de modo que `arquivo` corresponda ao caminho relativo à ficha.
 
 ```sh
-python -c "from shutil import copyfile; copyfile('skills/higgsfield-media-production/assets/exemplo/corte.json', 'trabalho/v01/corte.json')"
+python -c "from shutil import copyfile; copyfile('skills/animation-studio/assets/exemplo/corte.json', 'trabalho/v01/corte.json')"
 python "$S/scripts/montar.py" trabalho/v01/corte.json trabalho/v01/final.mp4
 ```
 
