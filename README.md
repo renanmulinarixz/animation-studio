@@ -12,7 +12,7 @@
 
 O produtor pergunta pelo produto, pelo público, pelo destino e pelo efeito desejado. Se o usuário já respondeu a essas perguntas, o estúdio aproveita o contexto. Se ele pedir só uma proposta, a equipe entrega a proposta. Se pedir o filme, a equipe segue até a exportação, dentro dos recursos autorizados.
 
-**Prefere uma ficha visual?** Baixe o [painel offline](https://raw.githubusercontent.com/renanmulinarixz/higgsfield-media-production/main/Estudio.html) ou abra [Estudio.html](Estudio.html) na cópia local do repositório. O GitHub exibe o código do arquivo. Salve o HTML no computador para usar os controles. Nele você pesquisa estilos, combina referências, experimenta uma composição de equipe e exporta o briefing em JSON para o assistente.
+**Prefere uma ficha visual?** Baixe o [painel offline](https://raw.githubusercontent.com/renanmulinarixz/higgsfield-video-studio/main/Estudio.html) ou abra [Estudio.html](Estudio.html) na cópia local do repositório. O GitHub exibe o código do arquivo. Salve o HTML no computador para usar os controles. Nele você pesquisa estilos, combina referências, experimenta uma composição de equipe e exporta o briefing em JSON para o assistente.
 
 ## Quem faz o quê
 
