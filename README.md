@@ -1,6 +1,10 @@
-![Animation Studio](docs/estudio.svg)
+<p align="center">
+  <a href="https://renanmulinarixz.github.io/animation-studio/"><img src="docs/pip-animado.svg" alt="Pip, a claquete do Animation Studio. Abrir o site." width="168"></a>
+</p>
 
 # Animation Studio
+
+[**Abrir o site**](https://renanmulinarixz.github.io/animation-studio/) · [Instalar](https://renanmulinarixz.github.io/animation-studio/#instalar) · [Conhecer os 10 agentes](https://renanmulinarixz.github.io/animation-studio/#equipe) · [Código do plugin](plugin.json) · [YouTube](https://www.youtube.com/@AnimationStudioPip)
 
 **Um estúdio de animação e vídeo que começa ouvindo o pedido.** A direção identifica o que já está decidido, pergunta o que falta e escolhe as pessoas, técnicas e ferramentas necessárias ao filme.
 
@@ -49,6 +53,14 @@ Use apenas as funções que fizerem sentido. Cada dot é um perfil de agente. Em
 Para cada opção, o [catálogo](skills/animation-studio/assets/estilos.csv) descreve aplicação, aparência, movimento e um teste visual. Quando a referência estiver fora da lista, siga o [método de pesquisa de estilos](skills/animation-studio/references/estilos.md) e construa uma ficha própria.
 
 ## Instalação
+
+Para instalar com a CLI Skills, abra o terminal na pasta do projeto e selecione o Codex quando solicitado.
+
+```sh
+npx skills add renanmulinarixz/animation-studio
+```
+
+Para instalar manualmente, siga estes passos.
 
 1. Copie a pasta [animation-studio](skills/animation-studio) inteira para o diretório de skills do assistente. No Codex, uma opção por projeto é `.agents/skills/`.
 2. Para perfis de agentes no Codex, copie os TOML de [`.codex/agents/`](.codex/agents) para a pasta equivalente do projeto. Preserve configurações locais que já existirem. O assistente também pode assumir os papéis diretamente.

@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="theme-color" content="#082f30">
+ <title>Animation Studio · Skill de animação para Codex</title>
+ <meta name="description" content="Crie vídeos com o Animation Studio no Codex. Conheça o Pip, explore 28 estilos, veja o que cada agente faz e copie o comando de instalação.">
+ <meta property="og:title" content="Animation Studio · Da ideia ao vídeo">
+ <meta property="og:description" content="Uma skill de animação para Codex. Conheça a equipe e teste um pedido.">
+ <meta property="og:image" content="https://renanmulinarixz.github.io/animation-studio/social.png">
+ <link rel="icon" href="pip.svg" type="image/svg+xml">
+ <link rel="stylesheet" href="studio.css">
+ <link rel="preload" href="fontes/fredoka.ttf" as="font" type="font/ttf" crossorigin>
+</head>
+<body>
+<svg width="0" height="0" class="symbols" aria-hidden="true"><defs>
+ <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5V4Q15 2 12 2H5Q2 2 2 5V12Q2 15 5 15"/></symbol>
+ <symbol id="up" viewBox="0 0 24 24"><path d="M5 19L19 5H6M19 5V18"/></symbol>
+ <symbol id="arr" viewBox="0 0 24 24"><path d="M3 12H21M13 4L21 12L13 20"/></symbol>
+ <symbol id="play" viewBox="0 0 24 24"><path d="M6 4q0-2 2-1l13 8q1 1 0 2L8 21q-2 1-2-1Z" fill="currentColor" stroke="none"/></symbol>
+ <symbol id="spark" viewBox="0 0 60 60"><path d="M30 0Q34 26 60 30Q34 34 30 60Q26 34 0 30Q26 26 30 0Z" stroke="none" fill="currentColor"/></symbol>
+</defs></svg>
+<div class="night">
+<header class="wrap"><a href="#inicio" class="logo"><img src="pip.svg" alt="">Animation <span>Studio</span></a>
+<nav aria-label="Conteúdo"><a href="#estilos">Estilos</a><a href="#equipe">Agentes</a><a href="#instalar">Instalação</a></nav>
+<a href="https://github.com/renanmulinarixz/animation-studio" class="git">GitHub<svg><use href="#up"/></svg></a>
+</header>
+</div><main id="inicio"><div class="night">
+<section class="wrap hero">
+ <div class="intro">
+  <h1>Da ideia ao <em>vídeo.</em></h1>
+  <p>Descreva uma cena no Codex. A skill Animation Studio reúne os agentes que cuidam do roteiro, da animação, do som e da edição.</p>
+  <div class="actions"><a href="#instalar" class="cta">Instalar a skill <svg><use href="#arr"/></svg></a><button id="demo"><svg><use href="#play"/></svg>Ver exemplo</button></div>
+ </div>
+ <div class="stage">
+  <svg class="orbit" viewBox="0 0 590 480" aria-hidden="true">
+   <g transform="rotate(-21 295 240)" stroke="#55867c" stroke-width="1.6">
+    <ellipse cx="296" cy="247" rx="288" ry="133" stroke-dasharray="8 11"/>
+    <ellipse cx="296" cy="247" rx="284" ry="137" transform="rotate(-15 296 247)" opacity=".5"/>
+    <circle cx="41" cy="185" r="9" fill="#ff7954" stroke="none"/>
+    <circle cx="559" cy="302" r="6" fill="#bcfa84" stroke="none"/>
+   </g>
+   <g fill="#feffec" stroke="none"><use href="#spark" x="55" y="82" width="50" height="50" color="#feffec"/><use href="#spark" x="503" y="291" width="58" height="58" color="#bcfa84"/><use href="#spark" x="489" y="46" width="27" height="27" color="#feffec"/></g>
+   <path d="M144 67L125 43M167 53L161 19M119 90L91 75" stroke="#ff7954" stroke-linecap="round" stroke-width="9"/>
+   <path d="M378 403Q465 444 419 382M414 401L418 379L439 388" stroke="#feffec" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+  </svg>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="pip.svg"><img class="pip" src="pip-animado.svg" alt="Pip, a claquete verde do Animation Studio"></picture>
+  <span class="caption">Pip</span>
+ </div>
+</section>
+</div>
+<section class="strip" id="estilos">
+ <div class="wrap">
+  <div class="row"><h2>28 estilos de vídeo</h2><div class="arrows">
+  <button id="back" aria-label="Estilos anteriores"><svg><use href="#arr"/></svg></button><button id="forward" aria-label="Mais estilos"><svg><use href="#arr"/></svg></button></div></div>
+  <div id="rail" role="group" aria-label="Escolha um estilo para ver a sugestão de uso"></div>
+  <div class="idea" aria-live="polite"><div><b id="chosen"></b><p id="when"></p></div><button id="try">Usar no pedido <svg><use href="#arr"/></svg></button></div>
+ </div>
+</section>
+<section id="instalar" class="wrap pair">
+ <div class="aside"><h2>Comece no Codex</h2><p>Na pasta do seu projeto, instale a skill e abra uma conversa nova. O segundo comando já traz uma cena para testar.</p>
+  <div class="links"><a href="https://github.com/renanmulinarixz/animation-studio/tree/main/skills/animation-studio">Abrir a skill<svg><use href="#up"/></svg></a>
+  <a href="https://github.com/renanmulinarixz/animation-studio/blob/main/plugin.json">Código do plugin<svg><use href="#up"/></svg></a></div>
+ </div>
+ <div class="steps">
+  <h3>1. Instale pelo terminal</h3>
+  <div class="cmd"><code id="install">npx skills add renanmulinarixz/animation-studio</code><button data-copy="install" aria-label="Copiar instalação"><svg><use href="#copy"/></svg>Copiar</button></div>
+  <details><summary>Prefere instalar à mão?</summary>
+   <p><a href="https://github.com/renanmulinarixz/animation-studio/archive/refs/heads/main.zip">Baixe o ZIP</a> e extraia a pasta <code>skills/animation-studio</code> inteira para <code>.agents/skills/animation-studio</code> no projeto. Para usar os perfis individuais, copie os arquivos TOML de <code>.codex/agents</code> para a mesma pasta no projeto. Preserve suas configurações.</p>
+  </details>
+  <h3>2. Faça um pedido</h3>
+  <div class="cmd"><code id="call">$animation-studio</code><button data-copy="call" aria-label="Copiar comando da skill"><svg><use href="#copy"/></svg>Copiar</button></div>
+  <label for="prompt">Edite o exemplo ou escolha um estilo acima.</label>
+  <textarea rows="4" id="prompt" spellcheck="true">$animation-studio Crie um vídeo vertical de 20 segundos sobre um eclipse. A câmera acompanha a Lua até ela cobrir o Sol. Mostre o roteiro antes de animar.</textarea>
+  <button data-copy="prompt" class="copytext"><svg><use href="#copy"/></svg>Copiar pedido completo</button>
+  <p class="note">A skill tem licença MIT. Os serviços de geração que você escolher podem cobrar créditos.</p>
+ </div>
+</section>
+<section id="equipe">
+ <div class="wrap pair">
+ <div class="aside"><h2>Quem faz o quê?</h2>
+ <p>A direção escolhe entre dez agentes conforme o pedido. Se o seu ambiente não aceita agentes separados, a mesma conversa pode seguir as etapas.</p>
+ <img class="smallpip" src="pip.svg" loading="lazy" alt=""></div>
+ <div id="roles"></div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap"><a class="logo" href="#inicio"><img src="pip.svg" alt="">Animation <span>Studio</span></a>
+<a href="https://www.youtube.com/@AnimationStudioPip">YouTube <svg><use href="#up"/></svg></a>
+<a href="https://github.com/renanmulinarixz/animation-studio">GitHub <svg><use href="#up"/></svg></a>
+<a href="https://github.com/renanmulinarixz/animation-studio/blob/main/LICENSE">MIT</a></div></footer>
+<dialog aria-labelledby="filmTitle"><div class="row"><h2 id="filmTitle">UMBRA</h2><button id="close" aria-label="Fechar exemplo"><svg viewBox="0 0 24 24"><path d="M4 4L20 20M4 20L20 4"/></svg></button></div><canvas width="1024" height="576" aria-label="Um disco atravessa o Sol e revela a palavra UMBRA."></canvas><div class="row"><p>Vinheta do projeto, desenhada ao vivo no navegador.</p><button id="again">Repetir</button></div></dialog>
+<div role="status" id="notice"></div>
+<script src="estilos.js"></script><script src="miniaturas.js"></script><script src="eclipse.js"></script><script src="studio.js"></script>
+</body></html>
