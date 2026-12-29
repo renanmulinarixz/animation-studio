@@ -2,6 +2,10 @@
 
 Execute os exemplos a partir da raiz do clone. Defina `S` como o caminho da pasta da skill. Para uma instalação independente, substitua esse caminho pelo diretório instalado. O painel e os scripts abaixo são opcionais. A conversa de briefing também funciona sem eles.
 
+## Referência e prova
+
+Para localizar mudanças de plano ou comparar ações em tempos diferentes, consulte [amostragem e comparação de vídeos](referencia.md). Os relatórios funcionam offline.
+
 ## Planejamento
 
 Abra `Estudio.html` na raiz do repositório. A pasta da skill contém o [modelo do painel](../assets/painel.in) e o catálogo para reproduzir a página em qualquer projeto. Python 3.11 ou superior é suficiente para o planejamento.

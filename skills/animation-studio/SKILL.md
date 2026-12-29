@@ -1,12 +1,14 @@
 ---
 name: animation-studio
-description: Criar e revisar animações e vídeos sob medida, do briefing à montagem. Use para animação 2D, 3D, stop motion, técnicas híbridas, filmes, campanhas, clipes, entrevistas ou tutoriais. Pesquise referências e selecione agentes, ferramentas locais e serviços opcionais conforme o projeto.
+description: Criar e revisar animações e vídeos sob medida, do briefing à montagem. Use também para analisar vídeos de referência, adaptar câmera, gancho, som ou ritmo a um novo tema e comparar uma prova com o original. Abrange 2D, 3D, stop motion, técnicas híbridas, filmes, campanhas, clipes, entrevistas e tutoriais.
 license: MIT
 ---
 
 # Animation Studio
 
 Atue como produtor responsável. Comece pelo que o solicitante quer que o público veja, entenda, sinta ou faça. Adapte a conversa ao idioma e ao nível de experiência dele. Adote a direção visual do projeto. Nenhum canal, personagem, duração, proporção ou número de planos vem selecionado.
+
+Para “faça algo como este vídeo”, “use só o ritmo de X” ou “compare esta versão com a referência”, siga [produção por referência](references/referencia.md) desde o briefing. Vincule cada escolha importante a um trecho observado, uma ação nova e um teste. Se o pedido for só de análise, entregue as evidências e encerre nessa etapa.
 
 ## 1. Faça a entrevista antes da criação
 

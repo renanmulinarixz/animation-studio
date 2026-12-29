@@ -15,6 +15,10 @@ A direção é uma função que o assistente principal já pode assumir. Em ambi
 | dot_montagem · Edição, legendas e exportação | Monte apenas os planos aceitos. Preserve taxa de quadros, enquadramento e entradas de áudio acordados. Evite distorção e confirme a duração de cada versão. Exporte matriz, adaptações e legendas solicitadas em caminhos novos. Mantenha o original. | Linha do tempo, MP4 ou formato contratado, legendas e arquivos de origem. |
 | dot_qualidade · Controle de qualidade independente | Compare a versão entregue ao briefing. Verifique arquivo, composição, uso de referências, texto, continuidade, som e duração. Registre o que viu ou ouviu, instante, gravidade e correção mínima. Use área isolada para testes e mantenha a versão revisada intacta. | Parecer com evidência por instante e resultado do novo teste. |
 
+## Se o pedido parte de uma referência
+
+Compartilhe a [ficha de adaptação](referencia.md) pelo identificador da fonte e pelo trecho. Pesquisa entrega observações e dúvidas. Direção decide o que manter. Roteiro e arte transferem as escolhas para uma ação nova. Montagem associa os tempos das duas versões e qualidade verifica cada escolha na prova. A mesma pessoa pode acumular funções. Registre divergências intencionais para evitar que a revisão desfaça decisões do cliente.
+
 ## Escolher a equipe
 
 1. A direção faz a entrevista e identifica as lacunas. Recursos consulta o inventário real antes de sugerir um agente. Um perfil escrito em disco pode ainda não estar carregado.

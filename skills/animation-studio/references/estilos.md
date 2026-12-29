@@ -4,11 +4,7 @@ O [catálogo](../assets/estilos.csv) contém 28 pontos de partida. Os nomes de a
 
 ## Análise de referência
 
-1. Identifique quais partes interessam. Uma referência de roteiro pode não indicar o visual desejado. Uma voz pode determinar a duração sem determinar a paleta.
-2. Examine as referências fornecidas. Quando houver lacunas, pesquise exemplos relevantes, materiais de bastidores e fontes técnicas. Se um link exigir acesso indisponível, peça o arquivo ou o trecho essencial quando realmente necessário. Não invente um visionamento.
-3. Para cada trecho útil, anote fonte, acesso real, segundo, composição, proporções do corpo ou objeto, pose, lente, direção de luz, materiais, distância focal aparente, contraste, movimento, ritmo, transição e relação com o som. Compare o instante anterior, o evento e a reação. Uma imagem estática não comprova o movimento.
-4. Derive uma regra aplicável e um teste. Exemplo — o personagem ocupa metade do quadro quando fala, cede o centro ao gesto e volta ao conjunto para a reação. Teste se a troca de alvo fica clara sem som.
-5. Preserve referências autorizadas. Crie arte e personagens próprios quando o projeto pedir uma criação original. Não confunda referência estética com autorização de cópia.
+Se o pedido parte de um vídeo específico, use [produção por referência](referencia.md). Para uma pesquisa aberta, compare exemplos por intenção. Observe como o enquadramento, o corpo, os materiais, a luz, a cor e o som orientam a atenção. Busque bastidores quando a técnica for relevante e não puder ser determinada pela imagem.
 
 ## Estilo ausente do catálogo
 
