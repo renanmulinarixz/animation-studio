@@ -56,6 +56,12 @@ def plan(data):
     choice = norm(values["estilo"])
     found = next((e for e in catalog() if choice in [norm(e["id"]), norm(e["nome"])]), None)
     roles = ["direcao", "recursos", *PROFILES.get(route, [])]
+    focus = data.get("aproveitar", "")
+    if not isinstance(focus, str):
+        raise ValueError("Descreva em texto o que aproveitar da referência")
+    focus = focus.strip()
+    if focus and "pesquisa" not in roles:
+        roles.insert(2, "pesquisa")
     if route and route != "planejamento" and data.get("trabalho_sonoro") is True and "som" not in roles:
         roles.insert(roles.index("montagem"), "som")
     if route:
@@ -67,6 +73,13 @@ def plan(data):
                "", "## Decisões", ""]
     for k, value in values.items():
         result += ["### " + QUESTIONS[k][0], "", value or "Em aberto", ""]
+    if focus:
+        result += ["## Adaptação por referência", "", focus, ""]
+        if not values["referencias"]:
+            result.append("Falta a fonte. Peça o arquivo, link ou trecho antes de atribuir escolhas ao vídeo.")
+        result += ["Consulte references/referencia.md. Preencha somente com evidências disponíveis.", "",
+                   "| Fonte e tempo | Observação | Hipótese | Nova ação | Teste e tempo na prova |",
+                   "| --- | --- | --- | --- | --- |", "| | | | | |", ""]
     result += ["## Direção de arte", ""]
     if found:
         result += [found["nome"], "", found["aparencia"], "", found["movimento"], "", "Teste — "+found["prova"]]

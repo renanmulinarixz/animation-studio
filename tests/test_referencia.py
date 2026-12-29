@@ -9,6 +9,25 @@ import unittest
 SKILL = Path(__file__).resolve().parents[1] / "skills/animation-studio"
 sys.path.insert(0, str(SKILL / "scripts"))
 import referencia as ref
+import estudio
+
+
+class Briefing(unittest.TestCase):
+    def test_scope_is_optional(self):
+        request = {"rota": "edicao", "referencias": "cliente.mp4"}
+        self.assertNotIn("dot_pesquisa", estudio.plan(request))
+        focus = "Apenas os movimentos de câmera"
+        draft = estudio.plan(dict(request, aproveitar=focus))
+        self.assertIn(focus, draft)
+        self.assertIn("dot_pesquisa", draft)
+        self.assertNotIn("dot_geracao", draft)
+        self.assertEqual(estudio.plan(dict(request, rota="animacao", aproveitar=focus))
+                         .count("dot_pesquisa"), 1)
+        with self.assertRaises(ValueError):
+            estudio.plan(dict(request, aproveitar=True))
+
+    def test_panel_matches_export(self):
+        self.assertEqual(estudio.panel(), (SKILL.parents[1] / "Estudio.html").read_text("utf8"))
 
 
 class Reference(unittest.TestCase):
