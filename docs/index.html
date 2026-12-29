@@ -30,7 +30,7 @@
 <section class="wrap hero">
  <div class="intro">
   <h1>Da ideia ao <em>vídeo.</em></h1>
-  <p>Descreva uma cena no Codex. A skill Animation Studio reúne os agentes que cuidam do roteiro, da animação, do som e da edição.</p>
+  <p>Descreva uma cena ou mostre um vídeo de referência no Codex. O Animation Studio adapta a câmera, o ritmo e a montagem à sua ideia.</p>
   <div class="actions"><a href="#instalar" class="cta">Instalar a skill <svg><use href="#arr"/></svg></a><button id="demo"><svg><use href="#play"/></svg>Ver exemplo</button></div>
  </div>
  <div class="stage">
@@ -71,8 +71,9 @@
   </details>
   <h3>2. Faça um pedido</h3>
   <div class="cmd"><code id="call">$animation-studio</code><button data-copy="call" aria-label="Copiar comando da skill"><svg><use href="#copy"/></svg>Copiar</button></div>
-  <label for="prompt">Edite o exemplo ou escolha um estilo acima.</label>
-  <textarea rows="4" id="prompt" spellcheck="true">$animation-studio Crie um vídeo vertical de 20 segundos sobre um eclipse. A câmera acompanha a Lua até ela cobrir o Sol. Mostre o roteiro antes de animar.</textarea>
+  <label for="prompt">Edite o pedido ou escolha outro exemplo.</label>
+  <div class="examples"><button id="refPrompt" aria-pressed="true">Com referência</button><button id="eclipsePrompt" aria-pressed="false">Cena de eclipse</button></div>
+  <textarea rows="6" id="prompt" spellcheck="true">$animation-studio Use https://renanmulinarixz.github.io/animation-studio/arco.mp4 como referência de câmera. Crie um vídeo vertical de 20 segundos sobre como uma grua cresce. Mostre o detalhe que explica o mecanismo e abra o plano para revelar o que mudou. Compare a prova com a referência.</textarea>
   <button data-copy="prompt" class="copytext"><svg><use href="#copy"/></svg>Copiar pedido completo</button>
   <p class="note">A skill tem licença MIT. Os serviços de geração que você escolher podem cobrar créditos.</p>
  </div>
@@ -90,7 +91,32 @@
 <a href="https://www.youtube.com/@AnimationStudioPip">YouTube <svg><use href="#up"/></svg></a>
 <a href="https://github.com/renanmulinarixz/animation-studio">GitHub <svg><use href="#up"/></svg></a>
 <a href="https://github.com/renanmulinarixz/animation-studio/blob/main/LICENSE">MIT</a></div></footer>
-<dialog aria-labelledby="filmTitle"><div class="row"><h2 id="filmTitle">UMBRA</h2><button id="close" aria-label="Fechar exemplo"><svg viewBox="0 0 24 24"><path d="M4 4L20 20M4 20L20 4"/></svg></button></div><canvas width="1024" height="576" aria-label="Um disco atravessa o Sol e revela a palavra UMBRA."></canvas><div class="row"><p>Vinheta do projeto, desenhada ao vivo no navegador.</p><button id="again">Repetir</button></div></dialog>
+<dialog aria-labelledby="filmTitle">
+ <div class="screening">
+  <div class="row filmHeader">
+   <span>Obras por dentro · 34 s</span>
+   <button id="close" aria-label="Fechar exemplo" autofocus><svg viewBox="0 0 24 24"><path d="M4 4L20 20M4 20L20 4"/></svg></button>
+  </div>
+  <video id="film" width="720" height="1280" controls playsinline preload="none" poster="arco.jpg" aria-label="Quem segura o arco durante a obra? Vídeo narrado e legendado em português" src="arco.mp4"></video>
+  <div class="filmInfo">
+   <h2 id="filmTitle">Quem segura o arco durante a obra?</h2>
+   <p>Veja como a câmera acompanha a construção, da primeira pedra à retirada da madeira.</p>
+   <div class="chapters" role="group" aria-label="Ir para uma cena">
+    <button data-time="0" aria-current="true"><span>00:00</span>O desafio do arco</button>
+    <button data-time="4.84"><span>00:05</span>O molde de madeira</button>
+    <button data-time="16.18"><span>00:16</span>O encaixe da última pedra</button>
+    <button data-time="21.51"><span>00:22</span>A retirada do molde</button>
+    <button data-time="26.22"><span>00:26</span>O caminho das forças</button>
+   </div>
+   <button id="adapt" class="cta">Usar como referência <svg><use href="#arr"/></svg></button>
+   <p class="fallback" hidden>O player não abriu. <a href="arco.mp4">Acessar o vídeo em MP4</a></p>
+   <details><summary>Transcrição e créditos</summary>
+    <p>Se o arco tem um buraco no meio, onde o pedreiro apoia a primeira pedra? Ele monta um suporte provisório de madeira. O nome desse molde é cimbre. As pedras em forma de cunha sobem pelos dois lados, apoiadas na madeira. A última peça entra no alto. É a chave que fecha o arco. Com o arco completo e estável, a equipe baixa o molde devagar. As pedras se comprimem. Os apoios nas duas pontas recebem o peso e um empurrão lateral.</p>
+    <p>Animation Studio · Maquete ilustrativa. Narração sintética em português com <a href="https://huggingface.co/kyutai/pocket-tts-without-voice-cloning">Pocket TTS, Kyutai</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Voz processada, edição e mixagem próprias. <a href="arco.mp4">Abrir o MP4</a></p>
+   </details>
+  </div>
+ </div>
+</dialog>
 <div role="status" id="notice"></div>
-<script src="estilos.js"></script><script src="miniaturas.js"></script><script src="eclipse.js"></script><script src="studio.js"></script>
+<script src="estilos.js"></script><script src="miniaturas.js"></script><script src="studio.js"></script>
 </body></html>

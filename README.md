@@ -18,6 +18,22 @@ O produtor pergunta pelo produto, pelo público, pelo destino e pelo efeito dese
 
 **Prefere uma ficha visual?** Baixe o [painel offline](https://raw.githubusercontent.com/renanmulinarixz/animation-studio/main/Estudio.html) ou abra [Estudio.html](Estudio.html) na cópia local do repositório. O GitHub exibe o código do arquivo. Salve o HTML no computador para usar os controles. Nele você pesquisa estilos, combina referências, experimenta uma composição de equipe e exporta o briefing em JSON para o assistente.
 
+## Parta de um vídeo de referência
+
+[**Assista ao exemplo de 34 segundos**](https://renanmulinarixz.github.io/animation-studio/arco.mp4) · [Ver os capítulos e adaptar o pedido](https://renanmulinarixz.github.io/animation-studio/)
+
+Quem segura um arco de pedra durante a obra? Aos 16 segundos a câmera mostra a peça amarela e o vão que ela vai ocupar. Aos 22 segundos o plano se abre para acompanhar a retirada do molde de madeira. Experimente usar essa mudança de enquadramento para explicar outro assunto.
+
+> Use $animation-studio. Do vídeo docs/arco.mp4, aproveite só a câmera. Quero explicar como uma grua cresce em um vídeo vertical de 20 segundos. Mostre o encaixe da nova peça e depois a torre mais alta. Compare a prova com os dois momentos da referência.
+
+Você pode indicar um trecho de um arquivo local ou um link acessível. No [painel offline](Estudio.html), o campo opcional **O que aproveitar de cada referência?** separa as escolhas de câmera, ritmo ou som do restante do material. A [orientação por referência](skills/animation-studio/references/referencia.md) explica como transformar observações em planos originais e verificar o resultado. Para inspecionar os quadros do exemplo, rode na raiz do repositório com Python 3.11+ e FFmpeg.
+
+```sh
+python skills/animation-studio/scripts/referencia.py analisar docs/arco.mp4 trabalho/arco --duracao 34
+```
+
+Abra `trabalho/arco/index.html`. A galeria indica mudanças visuais para revisão. Volte ao vídeo para distinguir um corte de um movimento ou um clarão. A demonstração tem narração sintética com [Pocket TTS da Kyutai](https://huggingface.co/kyutai/pocket-tts-without-voice-cloning) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), voz processada e mixagem própria.
+
 ## Quem faz o quê
 
 | Etapa | Responsáveis | Saída |
@@ -70,7 +86,7 @@ Se você instalou uma versão anterior, substitua a pasta da skill e atualize os
 
 ## Teste o estúdio
 
-O [exemplo UMBRA](skills/animation-studio/assets/exemplo) inclui uma ficha, uma cena original e uma montagem. Para experimentar a parte de planejamento, use Python 3.11 ou superior.
+O [exercício de renderização](skills/animation-studio/assets/exemplo) inclui uma ficha, uma cena original e uma montagem. Para experimentar a parte de planejamento, use Python 3.11 ou superior.
 
 ```sh
 python skills/animation-studio/scripts/estudio.py --buscar papel
@@ -82,7 +98,7 @@ O [guia técnico](skills/animation-studio/references/ferramentas.md) explica com
 Com Python e FFmpeg instalados, rode a suíte de testes local.
 
 ```sh
-python tests/test_studio.py -v
+python -m unittest discover -s tests -v
 ```
 
 [Entrevista](skills/animation-studio/references/briefing.md) · [Casos de atendimento](skills/animation-studio/references/casos.md) · [Produção e aceite](skills/animation-studio/references/producao.md) · [Fontes](skills/animation-studio/references/fontes.md) · [Licença MIT](LICENSE)

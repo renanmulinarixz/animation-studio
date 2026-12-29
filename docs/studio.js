@@ -3,14 +3,14 @@ const el=s=>document.querySelector(s)
 const team=[
  ['direcao','Direção','Lê o pedido, identifica as decisões em aberto e escolhe os agentes para o filme.'],
  ['recursos','Recursos','Confere quais ferramentas estão disponíveis, quais precisam de acesso e quando haverá custo.'],
- ['pesquisa','Pesquisa','Confere as fontes e separa as referências que ajudam a contar a história.'],
+ ['pesquisa','Pesquisa','Localiza as ações nos vídeos de referência e separa o que é visível do que precisa de confirmação.'],
  ['roteiro','Roteiro','Transforma a ideia em falas e planos com duração, enquadramento e ação.'],
  ['arte','Arte e câmera','Define o desenho dos personagens, a luz e os movimentos de câmera.'],
  ['geracao','Geração','Prepara as imagens e tomadas a partir da direção de arte e verifica a continuidade entre planos.'],
  ['animacao','Animação','Anima as ações, compõe as camadas e ajusta o ritmo dos movimentos.'],
  ['som','Som','Escolhe vozes, dirige a interpretação e equilibra diálogos, trilha e efeitos.'],
  ['montagem','Montagem','Combina os planos, sincroniza o som e as legendas e exporta o filme no formato escolhido.'],
- ['qualidade','Qualidade','Revê o arquivo final e aponta falhas de imagem, fala ou continuidade antes da entrega.']
+ ['qualidade','Qualidade','Compara a prova com o pedido e a referência nos momentos equivalentes. Confere imagem, fala e continuidade.']
 ]
 team.forEach(([id,name,text],i)=>{
  const row=document.createElement('details')
@@ -49,6 +49,7 @@ new ResizeObserver(ends).observe(rail)
 ends()
 el('#try').onclick=()=>{
  const box=el('#prompt')
+ markExample(null)
  box.value='$animation-studio Crie um vídeo de 20 segundos no estilo '+active.nome+'. Use como tema [descreva sua ideia]. '+active.movimento.replace(/[.]$/,'')+'. Mostre o roteiro antes de animar.'
  const index=box.value.indexOf('[')
  box.focus({preventScroll:true});box.setSelectionRange(index,box.value.lastIndexOf(']')+1)
@@ -72,21 +73,47 @@ for(const button of document.querySelectorAll('[data-copy]')){
   }
  }
 }
-const film=el('dialog'),canvas=el('canvas'),ctx=canvas.getContext('2d')
-let request
-function play(){
- cancelAnimationFrame(request)
- const start=performance.now()
- function frame(timestamp){
-  const t=Math.max(0,Math.min(6,(timestamp-start)/1000))
-  ctx.save()
-  window.desenhar(ctx,t,{largura:canvas.width,altura:canvas.height,u:t/6})
-  ctx.restore()
-  if(t<6)request=requestAnimationFrame(frame)
- }
- request=requestAnimationFrame(frame)
+const dialog=el('dialog'), film=el('#film'), promptBox=el('#prompt')
+const chapters=[...dialog.querySelectorAll('[data-time]')]
+const examples=[el('#refPrompt'), el('#eclipsePrompt')]
+function markExample(choice){
+ for(const button of examples)button.setAttribute('aria-pressed',String(button===choice))
 }
-el('#demo').onclick=()=>{film.showModal();play()}
-el('#again').onclick=play
-el('#close').onclick=()=>film.close()
-film.onclose=()=>cancelAnimationFrame(request)
+const samples=[promptBox.defaultValue,'$animation-studio Crie um vídeo vertical de 20 segundos sobre um eclipse. A câmera acompanha a Lua até ela cobrir o Sol. Mostre o roteiro antes de animar.']
+examples.forEach((button,i)=>{
+ button.onclick=()=>{
+  markExample(button)
+  promptBox.value=samples[i]
+  promptBox.focus({preventScroll:true})
+  promptBox.scrollIntoView({block:'center'})
+ }
+})
+promptBox.oninput=()=>markExample(null)
+function playAt(time){
+ film.currentTime=time
+ film.play().catch(error=>{
+  if(error.name==='NotSupportedError')el('.fallback').hidden=false
+ })
+}
+film.onerror=()=>{el('.fallback').hidden=false}
+film.ontimeupdate=()=>{
+ const current=chapters.filter(b=>Number(b.dataset.time)<=film.currentTime).pop()
+ for(const b of chapters){
+  if(b===current)b.setAttribute('aria-current','true')
+  else b.removeAttribute('aria-current')
+ }
+}
+for(const b of chapters)b.onclick=()=>{
+ dialog.scrollTop=0
+ playAt(Number(b.dataset.time))
+}
+el('#demo').onclick=()=>{dialog.showModal();dialog.scrollTop=0;playAt(0)}
+el('#close').onclick=()=>dialog.close()
+dialog.onclose=()=>{film.pause();dialog.querySelector('details').open=false}
+el('#adapt').onclick=()=>{
+ dialog.close()
+ el('#refPrompt').click()
+ const subject='como uma grua cresce'
+ const from=promptBox.value.indexOf(subject)
+ if(from>=0)promptBox.setSelectionRange(from,from+subject.length)
+}

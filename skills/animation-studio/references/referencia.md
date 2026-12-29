@@ -62,5 +62,6 @@ python skills/animation-studio/scripts/referencia.py comparar docs/arco.mp4 prov
 ```
 
 - **Analisar** gera amostras nos primeiros 60 s por padrão. Há mais quadros no primeiro segundo do trecho. `--limiar` controla a sensibilidade à variação de imagem, de acima de zero até 1, padrão 0,28. Diminua-o para obter mais candidatos. Flashes, legendas e movimento também podem passar desse valor. Confira o corte real no vídeo. Para filmes longos, escolha janelas relevantes e use uma nova pasta para cada uma.
+- Para distinguir corte de aproximação na entrada da pedra, repita a análise em outra pasta com `--inicio 16 --duracao 0.4 --passo 0.04`. No exemplo de 24 quadros por segundo, a passagem do conjunto ao detalhe ocorre de um quadro para o seguinte.
 - **Comparar** recebe os dois arquivos e os pares de tempos absolutos em segundos, primeiro referência, depois prova. Substitua os valores de exemplo por eventos que você localizou. A janela precisa caber dos dois lados nos dois arquivos. Uma janela menor que o intervalo entre quadros pode repetir a mesma imagem.
 - Abra `index.html` na nova pasta ou leia `mapa.json` e as imagens JPG. Os tempos correspondem aos quadros amostrados. O script não envia arquivos, não escuta o áudio e não julga semelhança. Use os originais para decidir sobre movimento, som e legibilidade.
