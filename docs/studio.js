@@ -73,8 +73,7 @@ for(const button of document.querySelectorAll('[data-copy]')){
   }
  }
 }
-const dialog=el('dialog'), film=el('#film'), promptBox=el('#prompt')
-const chapters=[...dialog.querySelectorAll('[data-time]')]
+const promptBox=el('#prompt')
 const examples=[el('#refPrompt'), el('#eclipsePrompt')]
 function markExample(choice){
  for(const button of examples)button.setAttribute('aria-pressed',String(button===choice))
@@ -89,29 +88,8 @@ examples.forEach((button,i)=>{
  }
 })
 promptBox.oninput=()=>markExample(null)
-function playAt(time){
- film.currentTime=time
- film.play().catch(error=>{
-  if(error.name==='NotSupportedError')el('.fallback').hidden=false
- })
-}
-film.onerror=()=>{el('.fallback').hidden=false}
-film.ontimeupdate=()=>{
- const current=chapters.filter(b=>Number(b.dataset.time)<=film.currentTime).pop()
- for(const b of chapters){
-  if(b===current)b.setAttribute('aria-current','true')
-  else b.removeAttribute('aria-current')
- }
-}
-for(const b of chapters)b.onclick=()=>{
- dialog.scrollTop=0
- playAt(Number(b.dataset.time))
-}
-el('#demo').onclick=()=>{dialog.showModal();dialog.scrollTop=0;playAt(0)}
-el('#close').onclick=()=>dialog.close()
-dialog.onclose=()=>{film.pause();dialog.querySelector('details').open=false}
 el('#adapt').onclick=()=>{
- dialog.close()
+ el('#filmDialog').close()
  el('#refPrompt').click()
  const subject='como uma grua cresce'
  const from=promptBox.value.indexOf(subject)

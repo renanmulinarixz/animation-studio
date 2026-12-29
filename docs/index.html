@@ -10,7 +10,7 @@
  <meta property="og:description" content="Uma skill de animação para Codex. Conheça a equipe e teste um pedido.">
  <meta property="og:image" content="https://renanmulinarixz.github.io/animation-studio/social.png">
  <link rel="icon" href="pip.svg" type="image/svg+xml">
- <link rel="stylesheet" href="studio.css">
+ <link rel="stylesheet" href="studio.css?v=2">
  <link rel="preload" href="fontes/fredoka.ttf" as="font" type="font/ttf" crossorigin>
 </head>
 <body>
@@ -31,7 +31,7 @@
  <div class="intro">
   <h1>Da ideia ao <em>vídeo.</em></h1>
   <p>Descreva uma cena ou mostre um vídeo de referência no Codex. O Animation Studio adapta a câmera, o ritmo e a montagem à sua ideia.</p>
-  <div class="actions"><a href="#instalar" class="cta">Instalar a skill <svg><use href="#arr"/></svg></a><button id="demo"><svg><use href="#play"/></svg>Ver exemplo</button></div>
+  <div class="actions"><a href="#instalar" class="cta">Instalar a skill <svg><use href="#arr"/></svg></a><a id="demo" href="arco.mp4"><svg><use href="#play"/></svg>Ver exemplo</a></div>
  </div>
  <div class="stage">
   <svg class="orbit" viewBox="0 0 590 480" aria-hidden="true">
@@ -91,7 +91,7 @@
 <a href="https://www.youtube.com/@AnimationStudioPip">YouTube <svg><use href="#up"/></svg></a>
 <a href="https://github.com/renanmulinarixz/animation-studio">GitHub <svg><use href="#up"/></svg></a>
 <a href="https://github.com/renanmulinarixz/animation-studio/blob/main/LICENSE">MIT</a></div></footer>
-<dialog aria-labelledby="filmTitle">
+<dialog id="filmDialog" aria-labelledby="filmTitle">
  <div class="screening">
   <div class="row filmHeader">
    <span>Obras por dentro · 34 s</span>
@@ -109,14 +109,15 @@
     <button data-time="26.22"><span>00:26</span>O caminho das forças</button>
    </div>
    <button id="adapt" class="cta">Usar como referência <svg><use href="#arr"/></svg></button>
-   <p class="fallback" hidden>O player não abriu. <a href="arco.mp4">Acessar o vídeo em MP4</a></p>
+   <p class="filmPlayback"><span id="filmStatus" role="status"></span><a href="arco.mp4">Abrir o vídeo em MP4</a></p>
    <details><summary>Transcrição e créditos</summary>
     <p>Se o arco tem um buraco no meio, onde o pedreiro apoia a primeira pedra? Ele monta um suporte provisório de madeira. O nome desse molde é cimbre. As pedras em forma de cunha sobem pelos dois lados, apoiadas na madeira. A última peça entra no alto. É a chave que fecha o arco. Com o arco completo e estável, a equipe baixa o molde devagar. As pedras se comprimem. Os apoios nas duas pontas recebem o peso e um empurrão lateral.</p>
-    <p>Animation Studio · Maquete ilustrativa. Narração sintética em português com <a href="https://huggingface.co/kyutai/pocket-tts-without-voice-cloning">Pocket TTS, Kyutai</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Voz processada, edição e mixagem próprias. <a href="arco.mp4">Abrir o MP4</a></p>
+    <p>Animation Studio · Maquete ilustrativa. Narração sintética em português com <a href="https://huggingface.co/kyutai/pocket-tts-without-voice-cloning">Pocket TTS, Kyutai</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Voz processada, edição e mixagem próprias.</p>
    </details>
   </div>
  </div>
 </dialog>
 <div role="status" id="notice"></div>
-<script src="estilos.js"></script><script src="miniaturas.js"></script><script src="studio.js"></script>
+<script src="player.js"></script>
+<script src="estilos.js"></script><script src="miniaturas.js"></script><script src="studio.js?v=2"></script>
 </body></html>

@@ -72,7 +72,9 @@ dialog a{text-decoration:underline}
 dialog button.cta{padding:12px 19px;font-size:16px}
 dialog button.cta:hover{background:var(--pale);color:var(--dark)}
 dialog details{margin-top:14px;font-size:13px;color:#c5d9d3}
-dialog details p{font-size:14px}.fallback{margin-top:12px}
+dialog details p{font-size:14px}
+.filmPlayback{margin-top:12px}
+#filmStatus:not(:empty){display:block;margin-bottom:4px}
 #notice:not(:empty){position:fixed;z-index:9;bottom:24px;width:max-content;max-width:90vw;background:var(--dark);padding:12px 24px;left:50%;transform:translateX(-50%);border-radius:12px;color:white;box-shadow:0 10px 24px #04262140;font-size:15px}
 @media(max-width:1010px){.wrap{width:91%}.actions{gap:18px}nav{gap:18px}.hero{padding:56px 0}.pair{grid-template-columns:35% 60%;padding-block:68px}.tile{flex-basis:calc((100% - 36px)/3)}.intro p{font-size:17px}.cta{padding:15px 21px}}
 @media(max-width:760px){header{height:70px}.logo{font-size:23px}.logo img{width:43px}nav{display:none}.git{padding:8px 13px;font-size:14px}
