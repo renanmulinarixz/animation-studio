@@ -2,6 +2,7 @@
 import argparse
 import csv
 import json
+import re
 import unicodedata
 from pathlib import Path
 
@@ -38,6 +39,25 @@ def norm(s):
     return unicodedata.normalize("NFKD", s.strip().casefold()).encode("ascii", "ignore").decode()
 
 
+def speech(data, sound):
+    """Preferência explícita, restrições e indícios de fala no briefing."""
+    choice = data.get("voz", "avaliar")
+    if choice not in ("avaliar", "dialogo", "narracao", "original", "sem_fala"):
+        raise ValueError("Escolha uma opção de voz válida.")
+    text = norm(sound)
+    if re.search(r"\b(silencio|mudo|sem (?:som|voz(?:es)?|fala[s]?|locucao|dialogos?|narracao|audio)|(?:so|apenas) (?:trilha|musica|efeitos))\b", text):
+        return "sem_fala"
+    if re.search(r"\b(?:manter|preservar|conservar) (?:a |o |as |os )?(?:voz|audio|gravacao|fala)", text):
+        return "original"
+    if choice != "avaliar":
+        return choice
+    if re.search(r"\b(dialogos?|vozes|falas?|criancas?|conversa|dublagem)\b", text):
+        return "dialogo"
+    if re.search(r"\b(narrador[ae]?|narracao|locucao|voz)\b", text):
+        return "narracao"
+    return "avaliar"
+
+
 def plan(data):
     """Gera uma proposta, sem atribuir agentes reais nem enviar pedidos."""
     if not isinstance(data, dict):
@@ -62,7 +82,9 @@ def plan(data):
     focus = focus.strip()
     if focus and "pesquisa" not in roles:
         roles.insert(2, "pesquisa")
-    if route and route != "planejamento" and data.get("trabalho_sonoro") is True and "som" not in roles:
+    mode = speech(data, values["som"])
+    spoken = mode in ("dialogo", "narracao")
+    if route and route != "planejamento" and (data.get("trabalho_sonoro") is True or spoken) and "som" not in roles:
         roles.insert(roles.index("montagem"), "som")
     if route:
         roles.append("qualidade")
@@ -87,6 +109,24 @@ def plan(data):
         result.append("Pesquisar a linguagem descrita. Se a escolha foi delegada, propor opções e registrar a decisão.")
     else:
         result.append("Identificar referências e intenção antes de definir a aparência.")
+    if spoken:
+        title = "Diálogo" if mode == "dialogo" else "Narração"
+        result += ["", "## Elenco por idade", "",
+                   f"{title} · Recomende no roteiro uma voz por papel com idioma, idade em cena, intenção e frase de teste.",
+                   "Priorize o elenco aprovado. Para um papel novo, proponha uma voz por descrição e explique a escolha.",
+                   "Consulte references/vozes.md. O plano não gera áudio."]
+    elif mode == "original":
+        result += ["", "Mantenha a gravação original e marque os tempos sem sintetizar outra voz."]
+    elif mode == "sem_fala":
+        result += ["", "Respeite a ausência de fala. Planeje a duração pela ação e pelo som autorizado."]
+    elif "roteiro" in roles:
+        result += ["", "Avalie no roteiro se a cena ganha clareza com fala ou só com ação. Justifique a escolha."]
+    if ("roteiro" in roles or "som" in roles) and not re.search(
+        r"\b(silencio|mudo|sem (som|audio|efeitos)|apenas (voz|dialogo)|so voz)\b", norm(values["som"])
+    ) and mode != "original":
+        result += ["", "## Efeitos de cena", "",
+                   "Marque a ação, o instante, o material e a distância. Preserve o espaço da fala.",
+                   "Use references/sonoplastia.md para comparar a cena com e sem efeitos."]
     result += ["", "## Equipe sugerida", "", " → ".join("dot_"+r for r in roles), "",
                "Confirme os recursos disponíveis e adapte os papéis antes de delegar. "
                "A ficha não aciona ferramentas, pagamentos ou publicação.", ""]

@@ -1,6 +1,6 @@
 ---
 name: animation-studio
-description: Criar e revisar animações e vídeos sob medida, do briefing à montagem. Use também para analisar vídeos de referência, adaptar câmera, gancho, som ou ritmo a um novo tema e comparar uma prova com o original. Abrange 2D, 3D, stop motion, técnicas híbridas, filmes, campanhas, clipes, entrevistas e tutoriais.
+description: Criar e revisar animações e vídeos sob medida, do briefing à montagem. Use também para analisar vídeos de referência, sugerir vozes no roteiro, testar diálogos locais, adaptar câmera, gancho, som ou ritmo a um novo tema e comparar uma prova com o original. Abrange 2D, 3D, stop motion, técnicas híbridas, filmes, campanhas, clipes, entrevistas e tutoriais.
 license: MIT
 ---
 
@@ -37,6 +37,10 @@ Quando a direção estiver aberta, compare poucas opções que resolvam o mesmo 
 ## 4. Desenvolva, teste e produza
 
 Siga [do roteiro à entrega](references/producao.md). Escolha roteiro, storyboard, decupagem ou lista de capturas conforme o tipo de vídeo. Planeje a duração a partir da ação, da música e da fala. Preserve áudios, textos e imagens aprovados.
+
+No roteiro, decida se a fala ajuda a cena. Respeite silêncio e gravações travadas. Para fala nova, inclua a [proposta de voz](references/vozes.md) por papel, a intenção, a primeira fala e a justificativa. Avalie [idade e atuação](references/elenco.md) no idioma real. Dê preferência ao elenco aprovado da série. Quando o pedido incluir produção, use as falas da prova na montagem e recalcule os cortes com o tempo gravado. Planejar não inicia a síntese.
+
+Na decupagem, aplique a [direção de efeitos por ação](references/sonoplastia.md). Marque a fonte visível, o instante do contato, a distância da câmera e o espaço reservado à fala. Preserve silêncios. Confira a mixagem com e sem efeitos.
 
 Faça uma prova do trecho de maior risco antes do lote. Confira identidade, gesto, contato, continuidade, leitura, som e compatibilidade com o destino. Corrija no ponto de origem. Use geração apenas onde agregar valor. Quando houver ferramentas e pedido de produção, execute o trabalho até o arquivo reproduzível. Um plano de produção só conclui um pedido de planejamento.
 

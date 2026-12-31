@@ -34,7 +34,7 @@ p{margin:0}footer{margin:20px 0}#route{max-width:100%}#query{max-width:390px;mar
 <div class="grid" id="styles"></div><footer><button onclick="go(0)">Voltar ao pedido</button></footer></div>
 <div id="p2" hidden><h2>Quem entra em cena?</h2><p class="info">A composição da equipe é uma sugestão. O assistente confere as capacidades disponíveis antes de delegar.</p>
 <section><select id="route" aria-label="Caminho de produção"><option value="">A definir na entrevista</option></select><label><input id="sound" type="checkbox"> Preparar ou editar som</label></section>
-<div id="decision"><h3>Equipe sugerida</h3><p id="staff"></p><h3 style="margin-top:15px">Próxima conversa</h3><div id="ask"></div></div>
+<div id="decision"><label><span aria-hidden="true">🔊</span> Voz no roteiro <select id="voice"><option value="avaliar">Avaliar na cena</option><option value="dialogo">Diálogo</option><option value="narracao">Narração</option><option value="original">Preservar gravação</option><option value="sem_fala">Sem fala</option></select></label><p id="voiceNote" aria-live="polite"></p><small id="sfxNote">Na decupagem, relacione o som ao movimento e à distância da câmera.</small><h3>Equipe sugerida</h3><p id="staff"></p><h3 style="margin-top:15px">Próxima conversa</h3><div id="ask"></div></div>
 <footer><button class="primary" onclick="save()">Baixar briefing JSON ↓</button><button onclick="document.getElementById('file').click()">Reabrir ficha</button><input id="file" type="file" accept=".json" hidden><button onclick="go(0)">Editar respostas</button></footer><small>Envie o JSON ao assistente ou use o script estudio.py para gerar um plano em Markdown. O arquivo é salvo só quando você o baixa. Nenhuma conta é necessária.</small></div></main>
 <script>
 // Ilustrações conceituais, feitas em vetores. Os renders reais dependem do projeto.
@@ -113,20 +113,28 @@ function gallery(){
  $('styles').append(item)
  }
 }
-function data(){return {...Object.fromEntries(Object.keys(q).map(k=>[k,$(k).value.trim()])),aproveitar:$('aproveitar').value.trim(),rota:$('route').value,trabalho_sonoro:$('sound').checked}}
+function data(){return {...Object.fromEntries(Object.keys(q).map(k=>[k,$(k).value.trim()])),aproveitar:$('aproveitar').value.trim(),rota:$('route').value,voz:$('voice').value,trabalho_sonoro:$('sound').checked}}
 function review(){
  const d=data(), team=['direcao','recursos',...(routes[d.rota]||[])]
  if(d.aproveitar&&!team.includes('pesquisa'))team.splice(2,0,'pesquisa')
- if(d.rota&&d.rota!=='planejamento'&&d.trabalho_sonoro&&!team.includes('som'))team.splice(team.indexOf('montagem'),0,'som')
+ const sound=str(d.som)
+ const quiet=/\b(silencio|mudo|sem (?:som|voz(?:es)?|fala[s]?|locucao|dialogos?|narracao|audio)|(?:so|apenas) (?:trilha|musica|efeitos))\b/.test(sound)
+ const preserve=/\b(?:manter|preservar|conservar) (?:a |o |as |os )?(?:voz|audio|gravacao|fala)/.test(sound)
+ const mode=quiet?'sem_fala':preserve?'original':d.voz
+ const speak=['dialogo','narracao'].includes(mode)||(mode==='avaliar'&&/\b(dialogos?|vozes|falas?|criancas?|conversa|dublagem|narrador[ae]?|narracao|locucao|voz)\b/.test(sound))
+ $('voiceNote').textContent=speak?'Sugira uma voz e uma fala de teste por papel. Reutilize o elenco aprovado quando houver.':mode==='original'?'Preserve a gravação original.':mode==='sem_fala'?'Planeje a cena sem fala.':'Avalie se a fala ajuda a contar a história.'
+ if(d.rota&&d.rota!=='planejamento'&&(d.trabalho_sonoro||speak)&&!team.includes('som'))team.splice(team.indexOf('montagem'),0,'som')
  if(d.rota)team.push('qualidade')
  $('staff').textContent=team.map(t=>'dot_'+t).join(' → ')
+ $('sfxNote').hidden=mode==='original'||/\b(silencio|mudo|sem (som|audio|efeitos)|apenas (voz|dialogo)|so voz)\b/.test(sound)
  const gaps=Object.keys(q).filter(k=>!d[k]).slice(0,3)
  $('ask').textContent=gaps.map(k=>q[k][0]).join('  ')||'Confira o que ficou delegado e as restrições de produção.'
 }
+$('voice').onchange=review
 function save(){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(data(),null,2)],{type:'application/json'}));a.download='briefing.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
 $('file').onchange=async e=>{try{const d=JSON.parse(await e.target.files[0].text());if(!d||!Object.keys(q).some(k=>typeof d[k]==='string'))throw Error()
 for(const k of Object.keys(q))$(k).value=typeof d[k]==='string'?d[k]:''
 $('aproveitar').value=typeof d.aproveitar==='string'?d.aproveitar:''
-$('route').value=d.rota||'';$('sound').checked=d.trabalho_sonoro===true;go(0)}catch{alert('Selecione um briefing JSON do estúdio.')}}
+$('voice').value=d.voz||'avaliar';$('route').value=d.rota||'';$('sound').checked=d.trabalho_sonoro===true;go(0)}catch{alert('Selecione um briefing JSON do estúdio.')}}
 $('query').oninput=gallery;$('family').onchange=gallery;$('route').onchange=review;$('sound').onchange=review;gallery()
 </script></html>

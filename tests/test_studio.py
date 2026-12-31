@@ -29,6 +29,13 @@ class Intake(unittest.TestCase):
         self.assertNotIn("dot_geracao", draft)
         self.assertNotIn("dot_animacao", draft)
 
+    def test_voice_age(self):
+        data = {"rota": "edicao", "trabalho_sonoro": True, "som": "Duas crianças em português"}
+        self.assertIn("Elenco por idade", estudio.plan(data))
+        self.assertNotIn("Elenco por idade", estudio.plan(dict(data, som="silêncio")))
+        self.assertIn("criança escolar", (SKILL / "assets/elenco.csv").read_text("utf8"))
+        self.assertTrue((SKILL / "references/elenco.md").is_file())
+
     def test_catalog(self):
         rows = estudio.catalog()
         self.assertEqual(len({r["id"] for r in rows}), len(rows))

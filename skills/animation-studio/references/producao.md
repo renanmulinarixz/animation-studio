@@ -21,6 +21,7 @@ A teoria de câmera é uma ferramenta de atenção. Em conversa, considere o pla
 ## Prova, som e montagem
 
 - Faça o teste no formato de entrega. Verifique se o produto permanece fiel, se os membros têm articulação convincente, se há contato e peso, se uma mudança de escala precisa de aviso e se a legenda cobre informação.
+- Para diálogos, consulte [elenco por idade](elenco.md). Valide o som com o rosto e o idioma do personagem antes de repetir a voz na série. Registre a [direção de voz no roteiro](vozes.md) antes da síntese. Use a duração real e os intervalos de cada fala para acertar boca, câmera e legendas. Ligue os [efeitos](sonoplastia.md) aos gestos, materiais e mudanças de perspectiva.
 - Se houver locução, compare amostras na língua e no contexto do pedido. Leia sinais e números. Respeite o timbre aprovado. Use mapa de palavras, compassos ou batidas como relógio da edição. Diferencie canto de fala ritmada e sincronismo labial de simples alinhamento por cena.
 - Para arquivo com som direto, preserve uma cópia com a fala completa. Não retire uma frase de contexto. Para peças sem som, faça uma passagem de compreensão em silêncio. Para música, alinhe viradas sem ceifar finais e guarde faixas separadas.
 - Integre os resultados aceitos numa pasta versionada. Exportações com orientações diferentes exigem revisão de composição, enquadramento e texto. Use a ferramenta adequada à saída. O montador incluído é para cortes secos, com som externo opcional.
