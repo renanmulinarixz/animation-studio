@@ -1,0 +1,35 @@
+{
+  "elenco": {
+    "Lia": {
+      "idioma": "pt-BR",
+      "idade_em_cena": "jovem adulta",
+      "direcao": "Português do Brasil, voz jovem, curiosa, pergunta com surpresa",
+      "semente": 101
+    },
+    "Beto": {
+      "idioma": "pt-BR",
+      "idade_em_cena": "adulto",
+      "direcao": "Português do Brasil, voz adulta e tranquila de quem explica uma descoberta",
+      "semente": 207
+    }
+  },
+  "falas": [
+    {
+      "id": "pergunta",
+      "papel": "Lia",
+      "texto": "Se tirar a madeira, o arco cai?",
+      "pausa_ms": 240
+    },
+    {
+      "id": "resposta",
+      "papel": "Beto",
+      "texto": "Repara na pedra bem no meio.",
+      "pausa_ms": 350
+    },
+    {
+      "id": "descoberta",
+      "papel": "Lia",
+      "texto": "Ah, ela fecha o arco!"
+    }
+  ]
+}

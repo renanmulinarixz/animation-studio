@@ -1,0 +1,26 @@
+{
+  "duracao": 5,
+  "efeitos": [
+    {
+      "acao": "O vagão passa perto da câmera",
+      "arquivo": "trem.wav",
+      "inicio": 0,
+      "fim": 2.5,
+      "db": -9,
+      "pan": -0.12,
+      "saida": 0.45
+    },
+    {
+      "acao": "A câmera sobe até a rua",
+      "arquivo": "trem.wav",
+      "inicio": 2.05,
+      "fim": 5,
+      "recorte": 2.05,
+      "db": -16,
+      "pan": 0.1,
+      "filtro_hz": 650,
+      "entrada": 0.45,
+      "saida": 0.55
+    }
+  ]
+}
