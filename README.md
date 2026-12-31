@@ -34,13 +34,29 @@ python skills/animation-studio/scripts/referencia.py analisar docs/arco.mp4 trab
 
 Abra `trabalho/arco/index.html`. A galeria indica mudanças visuais para revisão. Volte ao vídeo para distinguir um corte de um movimento ou um clarão. A demonstração tem narração sintética com [Pocket TTS da Kyutai](https://huggingface.co/kyutai/pocket-tts-without-voice-cloning) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), voz processada e mixagem própria.
 
+## Ouça a cena antes de animar
+
+> $animation-studio Quero mostrar por que a ponte gira. Comece pelo barco chegando. Sugira duas vozes brasileiras e uma fala de teste por papel. Marque o instante da buzina, o giro da ponte e o ruído da água. Baixe os efeitos quando a dupla falar.
+
+O roteiro recomenda uma interpretação para cada papel. O Animation Studio preserva as vozes aprovadas da série, permite testar outra opção por descrição e reaproveita cada tomada aceita na montagem. Se a ação contar a história sozinha, peça uma cena sem fala.
+
+[Ouvir a demonstração](https://renanmulinarixz.github.io/animation-studio/#som) · [Direção de voz](skills/animation-studio/references/vozes.md) · [Efeitos por ação](skills/animation-studio/references/sonoplastia.md)
+
+Para ver a ordem de escolha sem instalar um modelo, rode na raiz do projeto com Python 3.11 ou mais recente.
+
+```sh
+python skills/animation-studio/scripts/vozes.py planejar skills/animation-studio/assets/dialogo.json
+```
+
+A síntese opcional usa VoxCPM2 instalado localmente. O modelo não vem no pacote. O estúdio gera WAV por fala, uma pista de diálogo e um mapa de tempos. A pista de efeitos usa FFmpeg e arquivos de áudio do seu projeto.
+
 ## Quem faz o quê
 
 | Etapa | Responsáveis | Saída |
 | --- | --- | --- |
 | 01 · Entrevista | [Direção](.codex/agents/dot_direcao.toml) | Intenção, materiais, decisões e perguntas em aberto |
 | 02 · Descoberta | [Recursos](.codex/agents/dot_recursos.toml) e [pesquisa](.codex/agents/dot_pesquisa.toml) | Agentes disponíveis, modelos, referências e limites |
-| 03 · Concepção | [Roteiro](.codex/agents/dot_roteiro.toml) e [arte](.codex/agents/dot_arte.toml) | Decupagem, linguagem visual e prova do trecho crítico |
+| 03 · Concepção | [Roteiro](.codex/agents/dot_roteiro.toml) e [arte](.codex/agents/dot_arte.toml) | Decupagem, vozes sugeridas por papel, efeitos por ação e prova do trecho crítico |
 | 04 · Produção | [Geração](.codex/agents/dot_geracao.toml), [animação](.codex/agents/dot_animacao.toml) e [som](.codex/agents/dot_som.toml) | Tomadas, cenas editáveis, voz ou trilha conforme o pedido |
 | 05 · Finalização | [Montagem](.codex/agents/dot_montagem.toml) e [qualidade](.codex/agents/dot_qualidade.toml) | Versões finais e revisão com evidências |
 

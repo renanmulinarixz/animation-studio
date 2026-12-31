@@ -4,11 +4,11 @@ const team=[
  ['direcao','Direção','Lê o pedido, identifica as decisões em aberto e escolhe os agentes para o filme.'],
  ['recursos','Recursos','Confere quais ferramentas estão disponíveis, quais precisam de acesso e quando haverá custo.'],
  ['pesquisa','Pesquisa','Localiza as ações nos vídeos de referência e separa o que é visível do que precisa de confirmação.'],
- ['roteiro','Roteiro','Transforma a ideia em falas e planos com duração, enquadramento e ação.'],
+ ['roteiro','Roteiro','Propõe falas, vozes e intenções por personagem e indica o instante de cada ação.'],
  ['arte','Arte e câmera','Define o desenho dos personagens, a luz e os movimentos de câmera.'],
  ['geracao','Geração','Prepara as imagens e tomadas a partir da direção de arte e verifica a continuidade entre planos.'],
  ['animacao','Animação','Anima as ações, compõe as camadas e ajusta o ritmo dos movimentos.'],
- ['som','Som','Escolhe vozes, dirige a interpretação e equilibra diálogos, trilha e efeitos.'],
+ ['som','Som','Testa as vozes, sincroniza efeitos com o movimento e ajusta o ambiente à distância da câmera.'],
  ['montagem','Montagem','Combina os planos, sincroniza o som e as legendas e exporta o filme no formato escolhido.'],
  ['qualidade','Qualidade','Compara a prova com o pedido e a referência nos momentos equivalentes. Confere imagem, fala e continuidade.']
 ]
@@ -74,11 +74,11 @@ for(const button of document.querySelectorAll('[data-copy]')){
  }
 }
 const promptBox=el('#prompt')
-const examples=[el('#refPrompt'), el('#eclipsePrompt')]
+const examples=[el('#refPrompt'), el('#eclipsePrompt'),el('#soundPrompt')]
 function markExample(choice){
  for(const button of examples)button.setAttribute('aria-pressed',String(button===choice))
 }
-const samples=[promptBox.defaultValue,'$animation-studio Crie um vídeo vertical de 20 segundos sobre um eclipse. A câmera acompanha a Lua até ela cobrir o Sol. Mostre o roteiro antes de animar.']
+const samples=[promptBox.defaultValue,'$animation-studio Crie um vídeo vertical de 20 segundos sobre um eclipse. A câmera acompanha a Lua até ela cobrir o Sol. Mostre o roteiro antes de animar.','$animation-studio Crie uma cena de 15 segundos com um metrô embaixo da avenida. Sugira no roteiro duas vozes em português brasileiro e uma frase de teste por personagem. Aproxime a câmera do trem na partida. Quando subir para a rua, abafe o som dos trilhos. Mostre uma prova local com e sem efeitos antes da montagem.']
 examples.forEach((button,i)=>{
  button.onclick=()=>{
   markExample(button)

@@ -10,7 +10,7 @@
  <meta property="og:description" content="Uma skill de animação para Codex. Conheça a equipe e teste um pedido.">
  <meta property="og:image" content="https://renanmulinarixz.github.io/animation-studio/social.png">
  <link rel="icon" href="pip.svg" type="image/svg+xml">
- <link rel="stylesheet" href="studio.css?v=2">
+ <link rel="stylesheet" href="studio.css?v=3">
  <link rel="preload" href="fontes/fredoka.ttf" as="font" type="font/ttf" crossorigin>
 </head>
 <body>
@@ -23,14 +23,14 @@
 </defs></svg>
 <div class="night">
 <header class="wrap"><a href="#inicio" class="logo"><img src="pip.svg" alt="">Animation <span>Studio</span></a>
-<nav aria-label="Conteúdo"><a href="#estilos">Estilos</a><a href="#equipe">Agentes</a><a href="#instalar">Instalação</a></nav>
+<nav aria-label="Conteúdo"><a href="#estilos">Estilos</a><a href="#som">Som</a><a href="#equipe">Agentes</a><a href="#instalar">Instalação</a></nav>
 <a href="https://github.com/renanmulinarixz/animation-studio" class="git">GitHub<svg><use href="#up"/></svg></a>
 </header>
 </div><main id="inicio"><div class="night">
 <section class="wrap hero">
  <div class="intro">
   <h1>Da ideia ao <em>vídeo.</em></h1>
-  <p>Descreva uma cena ou mostre um vídeo de referência no Codex. O Animation Studio adapta a câmera, o ritmo e a montagem à sua ideia.</p>
+  <p>Descreva uma cena ou mostre um vídeo de referência no Codex. O Animation Studio adapta a câmera, as vozes e a montagem à sua ideia.</p>
   <div class="actions"><a href="#instalar" class="cta">Instalar a skill <svg><use href="#arr"/></svg></a><a id="demo" href="arco.mp4"><svg><use href="#play"/></svg>Ver exemplo</a></div>
  </div>
  <div class="stage">
@@ -58,6 +58,48 @@
   <div class="idea" aria-live="polite"><div><b id="chosen"></b><p id="when"></p></div><button id="try">Usar no pedido <svg><use href="#arr"/></svg></button></div>
  </div>
 </section>
+<section id="som" aria-labelledby="somTitulo"><div class="wrap pair">
+ <div class="aside">
+  <span class="soundLabel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4m4-8v12m5-16v20m5-16v12m4-8v4"/></svg>Direção de som</span>
+  <h2 id="somTitulo">Ouça o que muda.</h2>
+  <p>O roteiro sugere quem fala e como interpretar a cena. Teste uma frase por personagem antes de animar.</p>
+  <p>Ouça o trem de perto. Quando a câmera sobe para a rua, o som dos trilhos fica abafado.</p>
+  <button id="trySound">Usar no meu roteiro <svg><use href="#arr"/></svg></button>
+ </div>
+ <div class="soundDeck">
+  <svg class="railScene" viewBox="0 0 600 202" role="img" aria-label="Um trem amarelo passa por um túnel sob a avenida">
+   <defs>
+    <pattern id="ties" width="25" height="12" patternUnits="userSpaceOnUse"><path d="M0 0h14v12H0z" fill="#597573"/></pattern>
+    <g id="railCar">
+     <rect width="192" height="75" rx="18" fill="#ffcd56"/><path d="M0 57h192v7H0z" fill="#ff744f"/>
+     <path d="M61 75V12h36v63m34 0V12h35v63" fill="#ffedb8"/>
+     <g fill="#123e43"><rect x="9" y="13" width="43" height="33" rx="7"/><rect x="66" y="17" width="26" height="28" rx="4"/><rect x="136" y="17" width="25" height="28" rx="4"/><rect x="104" y="13" width="19" height="33" rx="5"/><circle cx="32" cy="77" r="10"/><circle cx="158" cy="77" r="10"/></g>
+     <path d="M21 40l20-21M74 36l13-13m56 13 13-13" stroke="#84cec3" stroke-width="4"/>
+     <circle cx="181" cy="48" r="6" fill="#fff"/>
+    </g>
+    <pattern id="houses" width="178" height="76" patternUnits="userSpaceOnUse"><path fill="#609989" d="M0 90V8h55v82M59 90V26h44v64M110 90V15h65v75"/><path d="M12 19h32m-32 12h32m-32 12h32m24-6h28m-28 10h28m27-22h42m-42 11h42m-42 11h42" stroke="#c6edb3" stroke-width="5" stroke-dasharray="7 6"/></pattern>
+   </defs>
+   <g id="perspective">
+    <rect width="600" height="73" fill="#b0e6d4"/><rect width="600" height="63" fill="url(#houses)"/>
+    <path d="M0 64h600" stroke="#263f49" stroke-width="21"/><path d="M0 64h600" stroke="#fff3c6" stroke-width="2" stroke-dasharray="22 21"/>
+    <g id="traffic" fill="#ff805c"><path d="M11 61l9-14h33l12 14h8v9H0v-9z"/><path d="M23 51h26l7 10H17z" fill="#ffefd3"/><g fill="#102b38"><circle cx="15" cy="70" r="6"/><circle cx="59" cy="70" r="6"/></g></g>
+    <path fill="#163b3c" d="M0 74h600v195H0z"/><path d="M0 76h600M0 91h600" stroke="#51726e" stroke-width="6"/>
+    <path d="M0 102h600" stroke="#d6fadd" stroke-width="4" stroke-dasharray="66 70"/>
+    <rect y="204" width="600" height="12" fill="url(#ties)"/><path stroke="#a3b9ab" stroke-width="6" d="M0 202h600"/>
+    <g id="train"><use href="#railCar" x="-400" y="115"/><use href="#railCar" x="-200" y="115"/><use href="#railCar" y="115"/></g>
+   </g>
+  </svg>
+  <div class="soundBody">
+   <p class="lineRead">“Segue o metrô no túnel. Depois, sobe até a avenida.”</p>
+   <div class="listen" role="group" aria-label="Comparar a mesma fala">
+    <button data-take="fala" aria-pressed="false"><svg><use href="#play"/></svg>Só voz</button>
+    <button data-take="cena" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l6-5v16l-6-5H3zM16 9q3 3 0 6m3-9q6 6 0 12"/></svg>Com efeitos</button>
+   </div>
+   <audio id="ear" preload="none" controls src="cena.mp3" aria-label="Prova de som do metrô"></audio>
+   <small>Voz sintética em português brasileiro · 4 s</small>
+  </div>
+ </div>
+</div></section>
 <section id="instalar" class="wrap pair">
  <div class="aside"><h2>Comece no Codex</h2><p>Na pasta do seu projeto, instale a skill e abra uma conversa nova. O segundo comando já traz uma cena para testar.</p>
   <div class="links"><a href="https://github.com/renanmulinarixz/animation-studio/tree/main/skills/animation-studio">Abrir a skill<svg><use href="#up"/></svg></a>
@@ -72,7 +114,7 @@
   <h3>2. Faça um pedido</h3>
   <div class="cmd"><code id="call">$animation-studio</code><button data-copy="call" aria-label="Copiar comando da skill"><svg><use href="#copy"/></svg>Copiar</button></div>
   <label for="prompt">Edite o pedido ou escolha outro exemplo.</label>
-  <div class="examples"><button id="refPrompt" aria-pressed="true">Com referência</button><button id="eclipsePrompt" aria-pressed="false">Cena de eclipse</button></div>
+  <div class="examples"><button id="refPrompt" aria-pressed="true">Com referência</button><button id="eclipsePrompt" aria-pressed="false">Cena de eclipse</button><button id="soundPrompt" aria-pressed="false">Voz e efeitos</button></div>
   <textarea rows="6" id="prompt" spellcheck="true">$animation-studio Use https://renanmulinarixz.github.io/animation-studio/arco.mp4 como referência de câmera. Crie um vídeo vertical de 20 segundos sobre como uma grua cresce. Mostre o detalhe que explica o mecanismo e abra o plano para revelar o que mudou. Compare a prova com a referência.</textarea>
   <button data-copy="prompt" class="copytext"><svg><use href="#copy"/></svg>Copiar pedido completo</button>
   <p class="note">A skill tem licença MIT. Os serviços de geração que você escolher podem cobrar créditos.</p>
@@ -119,5 +161,6 @@
 </dialog>
 <div role="status" id="notice"></div>
 <script src="player.js"></script>
-<script src="estilos.js"></script><script src="miniaturas.js"></script><script src="studio.js?v=2"></script>
+<script src="estilos.js"></script><script src="miniaturas.js"></script><script src="studio.js?v=3"></script>
+<script src="som.js"></script>
 </body></html>
